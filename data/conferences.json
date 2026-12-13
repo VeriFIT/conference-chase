@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "categories": [
     "Formal methods",
     "Programming languages",
@@ -238,7 +238,7 @@
       "name": "Automated Technology for Verification and Analysis",
       "category": "Formal methods",
       "homepage": null,
-      "last_checked": "2026-12-08",
+      "last_checked": "2026-12-13",
       "editions": [
         {
           "year": 2026,
@@ -787,7 +787,7 @@
               "cfp": "https://www.date-conference.com/call-for-papers",
               "submission_link": "https://softconf.com/date27/conference/",
               "page_limit": "6 pages + 1 extra page exclusively for references (IEEE conference format, double-blind); extended abstracts 2 pages + 1 page references",
-              "notes": "Research papers, D/A/T/E tracks. Mandatory abstract 13 Sep 2026, final paper 20 Sep 2026 (both AoE 23:59:59 GMT-12, strict, no extensions) — both closed. Notification 23 Nov 2026 issued (accepted regular-paper/extended-abstract submission IDs published on the site). Camera-ready + author registration 16 Dec 2026 AoE and optional short pitch video 22 Jan 2027 AoE are still upcoming. DATE has no author-response/rebuttal phase; TPC may downgrade submissions to extended abstracts."
+              "notes": "Research papers, D/A/T/E tracks. Mandatory abstract 13 Sep 2026 and final paper 20 Sep 2026 (AoE 23:59:59 GMT-12, strict, no extensions) — both closed. Notification 23 Nov 2026 issued (accepted regular-paper / extended-abstract submission IDs published on the site). Camera-ready + author registration 16 Dec 2026 AoE and optional short pitch video 22 Jan 2027 AoE still upcoming. DATE has no author-response/rebuttal phase; the TPC may downgrade submissions to extended abstracts."
             },
             {
               "name": "Late Breaking Results",
@@ -801,7 +801,7 @@
               "cfp": "https://www.date-conference.com/call-for-papers",
               "submission_link": "https://softconf.com/date27/LBR/",
               "page_limit": "2-page extended abstract + 1 additional page exclusively for references (blind review)",
-              "notes": "Separate programme area of the same edition (not a main-track cycle). Final paper 29 Nov 2026 AoE has closed; notification 13 Jan 2027, optional short pitch video 22 Jan 2027 and camera-ready 29 Jan 2027 still upcoming."
+              "notes": "Separate programme area of the same edition (not a main-track cycle). Final paper 29 Nov 2026 AoE closed; notification 13 Jan 2027, optional short pitch video 22 Jan 2027 and camera-ready 29 Jan 2027 still upcoming."
             },
             {
               "name": "Multi-Partner Projects",
@@ -820,11 +820,11 @@
           ],
           "source": "https://www.date-conference.com/call-for-papers",
           "confidence": "high",
-          "notes": "DATE 2027 = 30th (anniversary) edition, 22-24 March 2027, ICD International Congress Center, Dresden, Germany. General Chair Robert Wille (TU Munich); Programme (PC) Chair Lukas Sekanina (Brno Univ. of Technology, CZ); Vice Programme Chair Nele Mentens (KU Leuven/Leiden) — per official DEC page. All deadlines AoE (23:59:59 GMT-12), strict, no extensions. As of 8 Dec 2026 no DATE 2027 paper submission call is open: research papers closed 20 Sep 2026, Multi-Partner Projects 25 Oct 2026, Late Breaking Results 29 Nov 2026, and the YPP PhD Forum (the only call still open at the start of December, extended from 30 Nov to Sun 6 Dec 2026 AoE, notification 15 Jan 2027) has also just closed — a Young People Programme activity, not a main-track cycle. Remaining upcoming, non-submission or non-main-track items: camera-ready/author registration 16 Dec 2026 AoE, Career Fair and University Fair submissions 15 Jan 2027, focus-session optional paper submission 17 Jan 2027 (notification 31 Jan, camera-ready 14 Feb 2027), optional short pitch videos 22 Jan 2027, LBR camera-ready 29 Jan 2027. No DATE 2028 edition, venue, dates or CFP have been announced: the official site, the EDAA news page and even the date28.date-conference.com subdomain still serve the DATE 2027 site, and the official archive lists past editions only up to DATE 2026 — so DATE 2027 is the most recently announced edition. Its next-cycle (2028) call is expected around spring/summer 2027 (research-paper deadline typically mid-September).",
-          "last_checked": "2026-12-08"
+          "notes": "DATE 2027 = 30th (anniversary) edition, 22-24 March 2027, ICD International Congress Center, Dresden, Germany. General Chair Robert Wille (TU Munich); Programme (PC) Chair Lukas Sekanina (Brno Univ. of Technology, CZ); Vice Programme Chair Nele Mentens (KU Leuven/Leiden) — per official DEC page. All deadlines AoE (23:59:59 GMT-12), strict, no extensions. Re-checked 13 Dec 2026: no DATE 2027 paper-submission call is open any more — research papers closed 20 Sep 2026, Multi-Partner Projects 25 Oct 2026, Late Breaking Results 29 Nov 2026, and the YPP PhD Forum (extended from 30 Nov to Sun 6 Dec 2026 AoE, notification 15 Jan 2027) has also closed; the PhD Forum is a Young People Programme activity, not a main-track cycle. Remaining upcoming items are non-submission or non-main-track: camera-ready/author registration 16 Dec 2026 AoE, Career Fair and University Fair submissions 15 Jan 2027, focus-session optional paper submission 17 Jan 2027 (notification 31 Jan, camera-ready 14 Feb 2027), optional short pitch videos 22 Jan 2027, LBR camera-ready 29 Jan 2027. No DATE 2028 edition, venue, dates or CFP have been announced: the official site, the EDAA news page and even the date28.date-conference.com subdomain still serve the DATE 2027 site, and the official archive lists past editions only up to DATE 2026 — so DATE 2027 is the most recently announced edition. Its next-cycle (2028) call is expected around spring/summer 2027 (research-paper deadline typically mid-September).",
+          "last_checked": "2026-12-13"
         }
       ],
-      "last_checked": "2026-12-08"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "dlt",
@@ -1435,7 +1435,7 @@
       "name": "International Conference on Software Engineering",
       "category": "SE & security",
       "homepage": "https://www.icse-conferences.org/",
-      "last_checked": "2026-11-13",
+      "last_checked": "2026-12-13",
       "editions": [
         {
           "year": 2027,
@@ -1495,23 +1495,23 @@
           "rounds": [
             {
               "name": "Main",
-              "abstract_deadline": "2027-06-24T23:59",
-              "submission_deadline": "2027-07-01T23:59",
+              "abstract_deadline": "2027-06-23T23:59",
+              "submission_deadline": "2027-06-30T23:59",
               "timezone": "AoE",
-              "rebuttal_start": "2027-09-24",
-              "rebuttal_end": "2027-09-26",
-              "notification": "2027-10-21",
+              "rebuttal_start": "2027-09-28",
+              "rebuttal_end": "2027-10-01",
+              "notification": "2027-10-22",
               "final_version": "2027-11-25",
               "cfp": "https://conf.researchr.org/track/icse-2028/icse-2028-papers",
               "submission_link": null,
-              "page_limit": "10 pages for the main text, inclusive of all figures/tables/appendices, + 2 pages of references only (ACM Primary Article Template, \\documentclass[sigconf,review,anonymous]{acmart}); accepted papers get one extra page for the camera-ready main text",
-              "notes": "Single submission cycle. All dates 23:59:59 AoE (UTC-12h). Author response period is 3 days (Sep 24-26, 2027). Major-revision resubmission due 2027-11-18; camera-ready of directly accepted papers 2027-11-25; final decision on major-revision papers 2027-12-19; camera-ready of accepted major-revision papers 2028-01-26. Double-anonymous review; outcomes Accept / Major Revision / Reject. HotCRP submission site announced as 'available soon' — no URL yet (icse2028.hotcrp.com returns 404 as of 2026-11-13)."
+              "page_limit": "10 pages for the main text, inclusive of all figures/tables/appendices, + 2 pages containing only references (ACM Primary Article Template, \\documentclass[sigconf,review,anonymous]{acmart}); accepted papers get one extra page for the camera-ready main text; major-revision papers get one additional page of text",
+              "notes": "Single submission cycle. All dates 23:59:59 AoE (UTC-12h). Mandatory abstract Jun 23, 2027; submission Jun 30, 2027; author response period Sep 28 - Oct 01, 2027 (CFP labels it '3 days'); notification Oct 22, 2027; revision (major-revision resubmission) due Nov 19, 2027; camera-ready of directly accepted papers Nov 25, 2027; final decision on major-revision papers Dec 20, 2027; camera-ready of accepted major-revision papers Jan 28, 2028. Double-anonymous review; outcomes Accept / Major Revision / Reject. HotCRP submission site announced as 'available soon' — no URL yet (icse2028.hotcrp.com still returns 404 as of 2026-12-13). NOTE: these dates were updated on the official CFP since the previous check (earlier version listed abstract Jun 24 / submission Jul 1 / response Sep 24-26 / notification Oct 21 / revision Nov 18 / final decision Dec 19 / final camera-ready Jan 26)."
             }
           ],
           "source": "https://conf.researchr.org/track/icse-2028/icse-2028-papers",
           "confidence": "high",
-          "notes": "ICSE 2028 (50th edition) is now the next edition with an upcoming paper submission deadline: official conf.researchr.org site is live, Sat 29 Apr - Sun 7 May 2028 at Hilton Waikoloa Village, Waikoloa, Hawaii, with the main conference May 3-5, 2028. Research Track CFP (checked 2026-11-13) states a single submission cycle: (mandatory) abstract Jun 24, 2027; submission Jul 1, 2027; author response Sep 24-26, 2027; notification Oct 21, 2027; revision due Nov 18, 2027; camera-ready of directly accepted papers Nov 25, 2027; final decision on major-revision papers Dec 19, 2027; camera-ready of accepted major-revision papers Jan 26, 2028 — all 23:59:59 AoE. PC chairs per the official Research Track committee page: Yuanfang Cai (Drexel University, US) and Lars Grunske (Humboldt University of Berlin, DE). Note the format changed from IEEE (ICSE 2027) to the ACM sigconf template for ICSE 2028. The previous edition, ICSE 2027 (Dublin, Apr 25 - May 1, 2027), has already passed its single research-track deadline (abstract Jun 23 / submission Jun 30, 2026; notification Oct 20, 2026); only its major-revision resubmission (Nov 17, 2026) and camera-ready milestones remain, which are not new submission rounds. ICSE 2029 (Tokyo) has no site or CFP yet.",
-          "last_checked": "2026-11-13"
+          "notes": "ICSE 2028 (50th edition) is the next edition with an upcoming paper submission deadline: official conf.researchr.org site live, Sat 29 Apr - Sun 7 May 2028 at Hilton Waikoloa Village, Waikoloa, Hawaii, with the main conference May 3-5, 2028. Re-verified 2026-12-13: the Research Papers CFP explicitly states a 'Single Submission Cycle' with the dates above (all 23:59:59 AoE); PC co-chairs per the official Research Track committee page are Yuanfang Cai (Drexel University, US) and Lars Grunske (Humboldt University of Berlin, DE). Format changed from IEEE (ICSE 2027) to the ACM sigconf/acmart template; hallucinated/fabricated references cause desk rejection. The previous edition, ICSE 2027 (Dublin, Apr 25 - May 1, 2027), passed its single research-track deadline (abstract Jun 23 / submission Jun 30, 2026; notification Oct 20, 2026) — only its major-revision/camera-ready milestones remain, which are not new submission rounds. ICSE 2029 (Tokyo, Japan, listed as 'Apr 2029' on icse-conferences.org) has no site or CFP yet. Other ICSE 2028 tracks (SEIP, NIER, SEET, Journal-first, workshops) are separate tracks, not cycles of the main research track, so they are not listed as rounds.",
+          "last_checked": "2026-12-13"
         }
       ]
     },
@@ -1652,11 +1652,11 @@
           "source": "https://www.floc26.org/ijcar",
           "confidence": "high",
           "notes": "As of 2026-12-08 there is still no IJCAR edition with an upcoming submission deadline, so the most recently announced edition with a full CFP (IJCAR 2026, held 26-29 July 2026 in Lisbon within FLoC 2026) is reported. Re-verified today: ijcar.org still reads 'Next Conference: IJCAR 2028, Montpellier, France', and ijcar.org/conferences lists IJCAR 2028, Montpellier, France, 'TBA-TBA July 2028 (LIPIcs)' with 'Program Chairs: TBA', 'Publicity: TBA', conference chairs David Delahaye and Simon Robillard (LIRMM, Université de Montpellier) - i.e. no dates, no CFP and no website (ijcar2028.org and 2028.ijcar.org do not resolve; WikiCFP has no IJCAR 2028 entry; web search engines were rate-limited/blocked today, so the search was done via official sites plus WikiCFP). The IJCAR steering committee page (ijcar.org/comitee) lists no 2028 program chairs. The latest AAR newsletter is still Issue No. 151 (September 2026) and contains no IJCAR 2028 item; cadeinc.org/conferences shows CADE-31 (Nijmegen, Netherlands, August 2027, with FSCD) as the next CADE, so 2027 is a CADE year and the next IJCAR is 2028. Dates re-read today from the official FLoC 2026 IJCAR CFP (JS-rendered page, read via a text-rendering proxy): abstracts 6 Feb 2026, papers 15 Feb 2026, rebuttal 31 Mar-3 Apr 2026, notification 14 Apr 2026, camera-ready 23 May 2026, conference 26-29 Jul 2026, all AoE; HotCRP at https://submissions.floc26.org/ijcar; 15 pages LNCS (regular) / 7 pages (short); PC chairs Biere/Lutz/Negri. Proceedings: Springer LNAI/LNCS 16688-16689 (open access); ijcar.org/conferences reports 112 submissions (93 regular + 19 short) / 49 accepted. Per the CADE/IJCAR management schedule (https://cadeinc.org/Schedule) an IJCAR 2028 CFP would be expected around mid-2027 with abstracts early Feb 2028 and papers mid-Feb 2028 - unofficial, so not reported as dates.",
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-13",
           "link": "https://www.floc26.org/ijcar"
         }
       ],
-      "last_checked": "2026-12-08"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "kr",
@@ -1815,7 +1815,7 @@
               "affiliation": "University of Southampton, UK"
             }
           ],
-          "notes": "No edition with an upcoming submission deadline exists as of 7 Dec 2026: LPAR-27/2027 is still not announced. Re-checked today: EasyChair Smart CFP search for 'LPAR' (https://easychair.org/cfp/search?query=LPAR) again reports 'There are no CFPs for future events matching your query' (LPAR-26 appears only under past events); the EasyChair CFP alias lpar27 and submission alias lpar27 return 404; no EasyChair Smart Program site at smart-program/LPAR-27/index.html (404); a broader EasyChair search for 'Logic for Programming' shows no future LPAR CFP; the LPAR-26 official site still links only past editions (LPAR-19..LPAR-25) and its final-day programme (30 Oct 2026) contains no next-edition announcement; Wikipedia's LPAR article (last edited 3 Oct 2026) lists no LPAR-26/27; WikiCFP's 2027 search for 'LPAR' returns no events; the aggregator conferences-computer.science/lpar/ states 'No call is open'; lpar.net is inaccessible (SSL hostname mismatch). Reported edition is therefore the most recently announced one, LPAR-26 (26th edition), whose deadlines have all passed. Conference chair: Geoff Sutcliffe (University of Miami & TU Wien); local arrangements chair: Lydia Kondylidou (LMU Munich); steering committee: Andrei Voronkov (University of Manchester), Nikolaj Bjorner (Microsoft Research), Geoff Sutcliffe (University of Miami).",
+          "notes": "No edition with an upcoming submission deadline exists as of 13 Dec 2026: LPAR-27/2027 is still not announced. Re-checked today: EasyChair Smart CFP search for 'LPAR' (https://easychair.org/cfp/search?query=LPAR) again reports 'There are no CFPs for future events matching your query' (LPAR-26 listed only under past events); a broader EasyChair search for 'Logic for Programming' shows no future LPAR CFP; the EasyChair CFP alias lpar27 and the smart-program site LPAR-27/index.html return 404; no lpar-27.info domain resolves; conferences-computer.science/lpar/2027/ is 404 and the LPAR landing page states 'No call is open'; the official LPAR-26 site still links only past editions (LPAR-19..LPAR-25) and its final-day programme (30 Oct 2026) contains no next-edition announcement; conference chair Geoff Sutcliffe's conference list (cs.miami.edu/home/geoff/) mentions only LPAR-26 (Oct 2026); Wikipedia's LPAR article (last edited 3 Oct 2026) and WikiCFP's 2027 search list no LPAR-27; lpar.net returns HTTP 403. Reported edition is therefore the most recently announced one, LPAR-26 (26th edition), whose deadlines have all passed. LPAR is held every 1-2 years, so LPAR-27 is likely announced in 2027. Conference chair: Geoff Sutcliffe (University of Miami & TU Wien); local arrangements chair: Lydia Kondylidou (LMU Munich); steering committee: Andrei Voronkov (University of Manchester), Nikolaj Bjorner (Microsoft Research), Geoff Sutcliffe (University of Miami). Site spells PC chairs' affiliations as 'RTWH Aachen' (typo for RWTH Aachen).",
           "rounds": [
             {
               "name": "Main",
@@ -1832,7 +1832,7 @@
               "notes": "Single-blind review; no author response/rebuttal period and no submission timezone stated on the official CFP or conference site. All main-track deadlines (abstract 3 Jun, papers 21 Jun, notification 3 Aug, camera-ready 17 Sep 2026) and the conference itself (25-30 Oct 2026, Spetses) have passed. Separate LPAR-shorts track (17 Aug 2026) and co-located IWIL workshop (17 Aug 2026) are not main-track rounds."
             }
           ],
-          "last_checked": "2026-12-07",
+          "last_checked": "2026-12-13",
           "link": "https://easychair.org/smart-program/LPAR-26/index.html",
           "conference_start": "2026-10-25",
           "conference_end": "2026-10-30",
@@ -1840,7 +1840,7 @@
           "confidence": "high"
         }
       ],
-      "last_checked": "2026-12-07"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "mfcs",
@@ -2000,13 +2000,13 @@
               "cfp": "https://neurips.cc/Conferences/2026/CallForPapers",
               "submission_link": "https://openreview.net/group?id=NeurIPS.cc/2026/Conference",
               "page_limit": "9 content pages (text, figures, tables) excluding references, technical appendices and the mandatory checklist; 10 pages at camera-ready (per Main Track Handbook)",
-              "notes": "ALL MAIN-TRACK DEADLINES PASSED (re-verified on the official Dates page on 2026-12-08). Reported as the most recently announced edition because no upcoming NeurIPS paper-submission deadline exists. Official main-track timeline (Dates page): abstract May 04 '26 AoE (all authors needed an active OpenReview profile by then); full paper incl. supplementary May 06 '26 AoE; reviews released to authors Jul 22 '26 AoE; author+reviewer+AC discussion Jul 27-Aug 03 '26 AoE; reviewer+AC discussion Aug 03-10 '26 AoE; author notifications Sep 24 '26 AoE; presentation-site preference form Sep 30 '26 AoE; paper location assignment notifications Oct 06 '26 17:00 UTC; camera-ready Nov 06 '26 AoE. Remaining 2026 items on the Dates page are non-paper items only (poster topics / last chance to move sessions Nov 15 '26; complimentary registrations & final schedules Dec 02 '26; career site closes Jan 12 '27)."
+              "notes": "ALL MAIN-TRACK DEADLINES PASSED (re-verified on the official Dates page on 2026-12-13). Reported as the most recently announced edition because no upcoming NeurIPS paper-submission deadline exists. Official main-track timeline (Dates page): abstract May 04 '26 AoE (all authors needed an active OpenReview profile by then); full paper incl. supplementary May 06 '26 AoE; reviews released to authors Jul 22 '26 AoE; author+reviewer+AC discussion Jul 27-Aug 03 '26 AoE; reviewer+AC discussion Aug 03-10 '26 AoE; author notifications Sep 24 '26 AoE; presentation-site preference form Sep 30 '26 AoE; paper location assignment notifications Oct 06 '26 17:00 UTC; camera-ready Nov 06 '26 AoE. Remaining 2026 items on the Dates page are non-paper items only (poster topics / last chance to move sessions Nov 15 '26; complimentary registrations & final schedules Dec 01 '26; career site closes Jan 12 '27)."
             }
           ],
           "source": "https://neurips.cc/Conferences/2026/Dates",
           "confidence": "high",
-          "notes": "As of 2026-12-08 there is NO upcoming NeurIPS paper-submission deadline, so the most recently announced edition with a complete CFP (NeurIPS 2026, the Fortieth) is reported. Its main-track deadlines (abstract May 4 / full paper May 6, 2026 AoE) passed, notifications went out Sep 24 '26 AoE, and the camera-ready deadline (Nov 06 '26 AoE) has also passed. NeurIPS 2026 is running right now: Dec 6-12 in Sydney (Expo day Dec 6, tutorial day Dec 7, tutorials Dec 7-10, exhibit hall Dec 8-10, main conference Dec 11-12, workshops/competitions Dec 11-12) with satellite sites Atlanta (Dec 9-13) and Paris (Dec 9-13; see https://neurips-europe.cc).\n\nThe NEXT edition, NeurIPS 2027, is confirmed by the official Future Meetings page (https://neurips.cc/Conferences/FutureMeetings) only as '2027 -- Europe' (2028: 'Western United States'). Re-verified 2026-12-08: https://neurips.cc/Conferences/2027, /Conferences/2027/CallForPapers and /Conferences/2027/Dates all return HTTP 404; OpenReview has no venue (https://openreview.net/group?id=NeurIPS.cc/2027/Conference -> 'Group Not Found: NeurIPS.cc/2027/Conference', response timestamped 2026-12-08); the NeurIPS blog (latest posts Dec 7 and Dec 4, 2026 - Sejnowski-Hinton prize and 2026 track 'reflections' posts; the October 2026 newsletter covers only 2026 logistics) and the homepage announcements contain no 2027 call. No host city, dates, committees or CFP are announced. Based on prior years a CFP would be expected in spring 2027 with an early-May submission deadline; third-party tracker dates for 2027 (abstract May 14-15 / full paper May 15-21, 2027; conference Dec 6-12, 2027) are explicitly projections and are NOT reported as deadlines.\n\nPC chairs and affiliations re-verified on https://neurips.cc/Conferences/2026 (Senior Program Chair: Finale Doshi-Velez, Harvard; Program Chairs: Jenna Wiens, David Rolnick, Nika Haghtalab, Marc Deisenroth; Assistant Program Chairs Caroline Weis (gsk.ai), Shengpu Tang (Emory), Michael Ito (U. Michigan) are not listed as PC chairs). Separate 2026 tracks (Evaluations & Datasets, Position Papers) shared the same May 4/May 6 deadlines but are distinct tracks with their own calls and submission portals, not rounds of the main track. The CFP page lists only the key dates (abstract May 4, full paper May 6, notification Sep 24), the paper template and the OpenReview submission link; the page limit comes from the official Main Track Handbook (neurips.cc/Conferences/2026/MainTrackHandbook).",
-          "last_checked": "2026-12-08"
+          "notes": "As of 2026-12-13 there is NO upcoming NeurIPS paper-submission deadline, so the most recently announced edition with a complete CFP (NeurIPS 2026, the Fortieth) is reported. Its main-track deadlines (abstract May 4 / full paper May 6, 2026 AoE) passed, notifications went out Sep 24 '26 AoE, and the camera-ready deadline (Nov 06 '26 AoE) also passed. NeurIPS 2026 has just concluded: Dec 6-12 in Sydney (Expo day Dec 6, tutorial day Dec 7, tutorials Dec 7-10, exhibit hall Dec 8-10, main conference Dec 11-12, workshops/competitions Dec 11-12) with satellite sites Atlanta (Dec 9-13) and Paris (Dec 9-13; see https://neurips-europe.cc). Best Paper Awards were announced Dec 8, 2026 (blog). The NEXT edition, NeurIPS 2027, is confirmed by the official Future Meetings page (https://neurips.cc/Conferences/FutureMeetings) only as '2027 -- Europe' (2028: 'Western United States'). Re-verified 2026-12-13: https://neurips.cc/Conferences/2027, /Conferences/2027/CallForPapers and /Conferences/2027/Dates all return HTTP 404; OpenReview has no venue (https://openreview.net/group?id=NeurIPS.cc/2027/Conference -> 'Group Not Found: NeurIPS.cc/2027/Conference', response timestamped 2026-12-13); the NeurIPS blog (latest posts Dec 8, Dec 7 and Dec 4, 2026 - Best Paper Awards, Sejnowski-Hinton prize, 2026 track 'reflections' posts; the October 2026 newsletter covers only 2026 logistics) and the homepage announcements contain no 2027 call. No host city, dates, committees or CFP are announced. Based on prior years a CFP would be expected in spring 2027 with an early-May submission deadline; third-party tracker dates for 2027 (abstract mid-May, full paper mid/late May 2027; conference Dec 2027) are explicitly projections and are NOT reported as deadlines. PC chairs and affiliations re-verified on https://neurips.cc/Conferences/2026 (Senior Program Chair: Finale Doshi-Velez, Harvard; Program Chairs: Jenna Wiens, David Rolnick, Nika Haghtalab, Marc Deisenroth; Assistant Program Chairs Caroline Weis (gsk.ai), Shengpu Tang (Emory), Michael Ito (U. Michigan) are not listed as PC chairs). Separate 2026 tracks (Evaluations & Datasets, Position Papers) shared the same May 4/May 6 deadlines but are distinct tracks with their own calls and submission portals, not rounds of the main track. The CFP page lists only the key dates (abstract May 4, full paper May 6, notification Sep 24), the paper template and the OpenReview submission link; the page limit comes from the official Main Track Handbook (neurips.cc/Conferences/2026/MainTrackHandbook).",
+          "last_checked": "2026-12-13"
         },
         {
           "year": 2027,
@@ -2037,7 +2037,7 @@
           "last_checked": "2026-10-02"
         }
       ],
-      "last_checked": "2026-12-08"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "oopsla",
@@ -2166,10 +2166,10 @@
               "submission_link": "https://planqc27.hotcrp.com",
               "page_limit": "2-5 page extended abstracts (single-column, 11pt acmsmall, excluding references)",
               "cfp": "https://popl27.sigplan.org/home/planqc-2027",
-              "notes": "7th PLanQC workshop, co-located with POPL 2027 (Sun 10 - Sat 16 Jan 2027, Hilton Mexico City Reforma); workshop day Tue 12 Jan 2027. Official 'Important Dates' (AoE, UTC-12h): submission Fri 30 Oct 2026, author notification Fri 27 Nov 2026, student travel support application Fri 1 Jan 2027, workshop Tue 12 Jan 2027. Re-verified 2026-12-08: HotCRP deadlines page still lists only 'Past - Submission deadline: Friday Oct 30, 2026, 11:59:59 PM AoE' (no extension, no second round) and reports '27 of 33 submissions accepted', so notification has gone out and the workshop page now lists the 15 accepted talks. Submissions were 2-5 page talk-proposal extended abstracts (work in progress welcome, links to preprints encouraged); accepted authors give talks or posters. No formal proceedings, so no rebuttal or camera-ready dates are announced. Remaining upcoming items: student travel support application Fri 1 Jan 2027 (form https://forms.gle/1PNmwekWC1CASTU59) and the workshop itself Tue 12 Jan 2027."
+              "notes": "7th PLanQC workshop, co-located with POPL 2027 (Sun 10 - Sat 16 Jan 2027, Hilton Mexico City Reforma); workshop day Tue 12 Jan 2027. Official 'Important Dates' (AoE, UTC-12h): submission Fri 30 Oct 2026, author notification Fri 27 Nov 2026, student travel support application Fri 1 Jan 2027 (form https://forms.gle/1PNmwekWC1CASTU59), workshop Tue 12 Jan 2027. Re-verified 2026-12-13: HotCRP deadlines page still lists only 'Past - Submission deadline: Friday Oct 30, 2026, 11:59:59 PM AoE' (no extension, no second round) and reports '27 of 33 submissions accepted'; the workshop page now lists the 15 accepted talks, so this deadline is closed. Submissions were 2-5 page talk-proposal extended abstracts (work in progress welcome, links to preprints encouraged); accepted authors give talks or posters. No formal proceedings, so no rebuttal or camera-ready dates are announced."
             }
           ],
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-13",
           "conference_start": "2027-01-12",
           "conference_end": "2027-01-12",
           "cfp": "https://popl27.sigplan.org/home/planqc-2027",
@@ -2181,10 +2181,11 @@
           ],
           "source": "https://popl27.sigplan.org/home/planqc-2027",
           "confidence": "high",
-          "notes": "No PLanQC edition with an upcoming submission deadline as of 2026-12-08: PLanQC 2027 is the most recently announced edition and its only submission deadline (Fri 30 Oct 2026 AoE) closed ~6 weeks ago (HotCRP lists it as Past, no extension; 27 of 33 submissions accepted, accepted-talks list posted on the workshop page). No PLanQC 2028 edition/CFP announced: the official series page (conf.researchr.org/series/planqc, re-checked 2026-12-08) still lists PLanQC 2027 as the latest edition, conf.researchr.org/home/planqc-2028 returns 404, popl28.sigplan.org is not reachable (the POPL series page lists POPL 2027 as the newest edition), and ICFP 2027 (Nijmegen, 26 Sep - 1 Oct 2027) has not yet selected its co-located workshops - its Call for Workshops/Tutorials/Co-located Events has a workshop proposal deadline of Fri 5 Feb 2027 (https://icfp27.sigplan.org/track/icfp-2027-icfp-workshops, portal https://icfp27events.hotcrp.com), so a PLanQC@ICFP 2027 or PLanQC@POPL 2028 announcement is possible later. Re-check in spring/summer 2027. PC chair: Charles Yuan (UW-Madison); organizers: Matthew Amy (Simon Fraser), Ross Duncan (Quantinuum), Robert Rand (U Chicago), Mathys Rennela (Unitary Foundation)."
+          "notes": "No PLanQC edition with an upcoming submission deadline as of 2026-12-13: PLanQC 2027 is the most recently announced edition and its only submission deadline (Fri 30 Oct 2026 AoE) has passed (HotCRP lists it as Past; 27 of 33 submissions accepted, accepted-talks list posted). Upcoming PLanQC 2027 items: student travel support application Fri 1 Jan 2027 and the workshop itself Tue 12 Jan 2027. No PLanQC 2028 edition/CFP announced: the official series page (conf.researchr.org/series/planqc, re-checked 2026-12-13) still lists PLanQC 2027 as the latest edition, conf.researchr.org/home/planqc-2028 returns 404, popl28.sigplan.org is unreachable (the POPL series page lists POPL 2027 as newest), and ICFP 2027 (Nijmegen, 26 Sep - 1 Oct 2027) has not yet selected its co-located workshops - its Call for Workshops/Tutorials/Co-located Events has a workshop proposal deadline of Fri 5 Feb 2027 (https://icfp27.sigplan.org/track/icfp-2027-icfp-workshops, portal https://icfp27events.hotcrp.com), so a PLanQC@ICFP 2027 or PLanQC@POPL 2028 announcement is possible later. Re-check in spring/summer 2027. PC chair (official committee page): Charles Yuan (UW-Madison); organizers: Matthew Amy (Simon Fraser), Ross Duncan (Quantinuum), Robert Rand (U Chicago), Mathys Rennela (Unitary Foundation).",
+          "link": "https://popl27.sigplan.org/home/planqc-2027"
         }
       ],
-      "last_checked": "2026-12-08"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "pldi",
@@ -2290,7 +2291,7 @@
               "abstract_deadline": null,
               "cfp": null,
               "submission_link": "https://easychair.org/conferences/?conf=qce27",
-              "notes": "No QCE 2027 Call for Technical Papers published as of 2026-12-08. Re-checked live today: https://qce.quantum.ieee.org/2027/ (also /call-for-technical-papers/ paths via /feed/, /wp-json/wp/v2/pages, /wp-sitemap.xml, and ?preview=true) all still return the WordPress 'Maintenance Mode' placeholder, so the QCE27 subsite exists but is unpublished. Root qce.quantum.ieee.org still serves the finished QCE26 site (Toronto, 13-18 Sep 2026, already held) and quantum.ieee.org (IEEE QTC) still points only at QCE26. https://easychair.org/cfp/QCE27 (and /cfp/qce27, /cfp/QCE2027) return HTTP 404 and the EasyChair Smart CFP index (1,029 listings, newest first) has no QCE27 entry; no Wayback snapshot of the /2027/ subsite exists either. The EasyChair conference site https://easychair.org/conferences/?conf=qce27 is now live and its login page states 'Submission of new papers for QCE27 (2027 IEEE International Conference on Quantum Computing and Engineering) is open', i.e. the submission system is provisioned/opened, but no public CFP, submission deadline, page limit, rebuttal, notification or camera-ready date is stated anywhere official. QCE is single-cycle for technical papers; all unannounced fields are null, not extrapolated."
+              "notes": "No QCE 2027 Call for Technical Papers published as of 2026-12-13. Re-checked live today: https://qce.quantum.ieee.org/2027/ (and /2027/call-for-technical-papers/, /2027/wp-json/wp/v2/pages) all still return the WordPress 'Maintenance Mode' placeholder, so the QCE27 subsite exists but is unpublished. Root qce.quantum.ieee.org still serves the finished QCE26 site (Toronto, 13-18 Sep 2026, already held) and quantum.ieee.org (IEEE QTC) still points only at QCE26. https://easychair.org/cfp/QCE27 and /cfp/qce27 return HTTP 404 and the EasyChair Smart CFP index (1,012 listings) has no QCE27 entry; no Wayback snapshot of the /2027/ subsite exists. The EasyChair conference site https://easychair.org/conferences/?conf=qce27 is live and its login page states 'Submission of new papers for QCE27 (2027 IEEE International Conference on Quantum Computing and Engineering) is open', i.e. the submission system is provisioned/opened, but no public CFP, submission deadline, page limit, rebuttal, notification or camera-ready date is stated anywhere official. QCE is single-cycle for technical papers; all unannounced fields are null, not extrapolated."
             }
           ],
           "location": "Raleigh, North Carolina, USA",
@@ -2299,11 +2300,11 @@
           "cfp": null,
           "source": "https://www.computer.org/resources/newsletters/quantum-week-alerts",
           "confidence": "high",
-          "notes": "Re-verified live 2026-12-08. IEEE Quantum Week 2027 = 8th Annual IEEE International Conference on Quantum Computing and Engineering (QCE), officially listed by the IEEE Computer Society as '10 October - 15 October, 2027 | Raleigh, North Carolina, USA' (https://www.computer.org/resources/newsletters/quantum-week-alerts, 'Learn More On Quantum Week' -> qce.quantum.ieee.org). The previous edition QCE 2026 (Metro Toronto Convention Centre, Toronto, 13-18 September 2026) has already taken place, so QCE 2027 is the next edition; its CFP is not yet announced (QCE27 subsite in 'Maintenance Mode', no EasyChair Smart CFP listing, no WikiCFP entry), hence cfp/PC chairs/page limit/all milestone dates are null. Conference dates and location are high-confidence from the official IEEE CS page; the CFP fields are simply not published yet (QCE calls typically open in winter/spring). Only new signal since the last check: the EasyChair QCE27 login page now reports that submission of new papers is open, but it publishes no dates.",
-          "last_checked": "2026-12-08"
+          "notes": "Re-verified live 2026-12-13. IEEE Quantum Week 2027 = 8th Annual IEEE International Conference on Quantum Computing and Engineering (QCE), officially listed by the IEEE Computer Society as '10 October - 15 October, 2027 | Raleigh, North Carolina, USA' (https://www.computer.org/resources/newsletters/quantum-week-alerts, 'Learn More On Quantum Week' -> qce.quantum.ieee.org). QCE 2026 (Metro Toronto Convention Centre, Toronto, 13-18 September 2026) has already taken place, so QCE 2027 is the next edition; its CFP is not yet announced (QCE27 subsite in 'Maintenance Mode', no EasyChair Smart CFP listing, no IEEE conference-portal entry), hence cfp/PC chairs/page limit/all milestone dates are null. Conference dates and location are high-confidence from the official IEEE CS page; the CFP fields are simply not published yet (QCE calls typically open in winter/spring). Only signal so far: the EasyChair QCE27 login page reports that submission of new papers is open, but it publishes no dates.",
+          "last_checked": "2026-12-13"
         }
       ],
-      "last_checked": "2026-12-08"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "qip",
@@ -2315,7 +2316,7 @@
         {
           "year": 2027,
           "location": "Singapore — University Cultural Centre, 50 Kent Ridge Cres, hosted by the Centre for Quantum Technologies (NUS)",
-          "notes": "Checked 8 Dec 2026. QIP 2027 (30th edition, Singapore, 20–26 Feb 2027; tutorials/AI Day 20–21 Feb, main programme 22–26 Feb) is the most recently announced edition: ALL of its paper submission deadlines have now passed (talks 5 Oct 2026; posters extended to 7 Dec 2026 18:00 UTC, HotCRP server now closed). QIP 2028 has not been announced — qip.iaqi.org/nextqip still lists Singapore 2027 and qipconference.org/2028 returns 404 — so there is currently no QIP edition with an upcoming submission deadline. Remaining upcoming QIP 2027 dates are non-submission: financial support applications 8 Dec 2026, financial support decisions 15 Dec 2026, early-bird registration 20 Dec 2026, registration closes 20 Jan 2027 (https://qipconference.org/2027/registration/). Omar Fawzi is the sole PC chair; topic chairs and Technical Operations Chair Christian Schaffner are listed separately and are not PC co-chairs. The home page Key Dates table still shows the unextended 4 Dec 2026 poster deadline and the conference dates 20–26 Feb 2027; the IAQI 'next QIP' page lists 2027-02-22 to 2026-02-26 (typo in the end-date year).",
+          "notes": "Re-checked 13 Dec 2026. NO QIP edition currently has an upcoming paper submission deadline: QIP 2027 (30th edition, Singapore; tutorials/AI Day 20–21 Feb 2027, main programme 22–26 Feb 2027) is the most recently announced edition and both its rounds have closed (talks 5 Oct 2026; posters extended to 7 Dec 2026 18:00 UTC, HotCRP server now closed). QIP 2028 is not yet announced — qip.iaqi.org/nextqip still lists Singapore 2027, qipconference.org/2028 returns 404, qip2028.org does not resolve, and web searches for 'QIP 2028' return nothing relevant; the host/venue is normally announced by the Steering Committee at the conference itself (Feb 2027). Remaining upcoming QIP 2027 dates are non-submission: financial support decisions 15 Dec 2026, early-bird registration 20 Dec 2026, registration closes 20 Jan 2027 (https://qipconference.org/2027/registration/). Omar Fawzi is the sole PC chair (listed on the Committees page as 'École Normale Supérieure de Lyon', on the CFP as 'Inria and École Normale Supérieure de Lyon'); topic chairs and Technical Operations Chair Christian Schaffner are separate roles, not PC co-chairs. The home page Key Dates table still shows the unextended 4 Dec 2026 poster deadline; the IAQI 'next QIP' page lists 2027-02-22 to 2026-02-26 (typo in the end-date year).",
           "rounds": [
             {
               "name": "Contributed talks (main track)",
@@ -2326,7 +2327,7 @@
               "cfp": "https://qipconference.org/2027/call/",
               "submission_link": "https://hotcrp.science.uva.nl/qip2027/",
               "page_limit": "3 pages for the extended abstract, excluding references (single-column, font size ≥11 pt); technical manuscript (arXiv PDF) uploaded separately, no page limit stated",
-              "notes": "PASSED. Two-step process: talk registration (title, short abstract, final author list, 1–2 topics) by 28 Sep 2026, then completion by 5 Oct 2026 (3-page extended abstract with no author names/affiliations, public versioned arXiv link(s), technical manuscript PDF, author-responsibility and generative-AI declarations, 'ready for review' checked). Author list frozen at the registration deadline; public arXiv posting required by the submission deadline (arXiv moderation-delay protection cutoff 30 Sep 2026, 18:00 UTC). QIP is single-track; topic chairs only help organise reviewing. No author-response/rebuttal period is mentioned anywhere in the CFP. Work presented as a contributed talk at TQC 2026 is ineligible. Talk decisions notified 30 Nov 2026; accepted papers published on the site 2 Dec 2026."
+              "notes": "PASSED. Two-step process: talk registration (title, short abstract, final author list, 1–2 topics) by 28 Sep 2026, then completion by 5 Oct 2026 (3-page extended abstract with no author names/affiliations, public versioned arXiv link(s), technical manuscript PDF, author-responsibility and generative-AI declarations, 'ready for review' checked). Author list frozen at the registration deadline; public arXiv posting required by the submission deadline (arXiv moderation-delay protection cutoff 30 Sep 2026, 18:00 UTC). QIP is single-track; topic chairs only help organise reviewing. No author-response/rebuttal period is mentioned anywhere in the CFP. Work presented as a contributed talk at TQC 2026 is ineligible. Talk decisions notified 30 Nov 2026."
             },
             {
               "name": "Posters",
@@ -2337,10 +2338,10 @@
               "cfp": "https://qipconference.org/2027/call/",
               "submission_link": "https://hotcrp.science.uva.nl/qip2027_posteronly/",
               "page_limit": null,
-              "notes": "PASSED. Original deadline 4 Dec 2026 (23:59 AoE), extended on the CFP to 7 Dec 2026, 18:00 UTC (the CFP text contains a typo, printing 'December 7, 2028'); the HotCRP poster server's deadline page confirms 'Monday Dec 7, 2026' and now shows the submission deadline as Past. Separate HotCRP server and independent review; a talk submission is not automatically considered for a poster. Rolling review began 5 Oct 2026 with target notification within two weeks of a submission being marked complete (no fixed notification date). Requires title, authors (presenter listed first), abstract and technical manuscript PDF; no extended abstract or arXiv posting required."
+              "notes": "PASSED — HotCRP poster server now states 'The deadline for registering submissions has passed'. Original deadline 4 Dec 2026 (23:59 AoE), extended on the CFP to 7 Dec 2026, 18:00 UTC (the CFP text contains a typo printing 'December 7, 2028'). Separate HotCRP server and independent review; a talk submission is not automatically considered for a poster. Rolling review began 5 Oct 2026 with target notification within two weeks of a submission being marked complete (no fixed notification date). Requires title, authors (presenter listed first), abstract and technical manuscript PDF; no extended abstract or arXiv posting required."
             }
           ],
-          "last_checked": "2026-12-08",
+          "last_checked": "2026-12-13",
           "link": "https://qipconference.org/2027/",
           "cfp": "https://qipconference.org/2027/call/",
           "conference_start": "2027-02-20",
@@ -2355,7 +2356,7 @@
           "confidence": "high"
         }
       ],
-      "last_checked": "2026-12-08"
+      "last_checked": "2026-12-13"
     },
     {
       "id": "sas",
@@ -2966,7 +2967,7 @@
       "name": "Verification, Model Checking, and Abstract Interpretation",
       "category": "Formal methods",
       "homepage": null,
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-13",
       "editions": [
         {
           "year": 2027,
@@ -2996,13 +2997,13 @@
               "cfp": "https://conf.researchr.org/home/VMCAI-2027#call-Call-for-Papers",
               "submission_link": "https://easychair.org/conferences/?conf=vmcai2027",
               "page_limit": "Regular papers 20 pages, tool papers 12 pages, case studies 20 pages (Springer LNCS format; references excluded, clearly marked appendices after the references not counted)",
-              "notes": "Single submission cycle, double-blind review of regular papers, Springer LNCS proceedings, submission via EasyChair. Official Important Dates (AoE, UTC-12): Paper Registration Wed 23 Sep 2026, Paper Submission Wed 30 Sep 2026, Notification Fri 6 Nov 2026, Camera Ready Fri 20 Nov 2026 - all now past (accepted papers and full program are posted on the official site). No author-response/rebuttal period is announced. Optional artifact evaluation ran in parallel with paper review (not a separate paper round): artifact registration 2026-09-25, artifact submission 2026-09-30, smoke-test notification 2026-10-07, end of artifact response period 2026-10-10, artifact notification 2026-11-06."
+              "notes": "Single submission cycle, double-blind review, Springer LNCS proceedings, EasyChair. Official Important Dates (AoE, UTC-12): Paper Registration Wed 23 Sep 2026, Paper Submission Wed 30 Sep 2026, Notification Fri 6 Nov 2026, Camera Ready Fri 20 Nov 2026 - ALL NOW PAST (accepted papers and full program are posted on the official site), so no VMCAI 2027 submission deadline is still open. No author-response/rebuttal period is announced. Optional artifact evaluation ran in parallel with paper review (not a separate paper round): artifact registration 2026-09-25, artifact submission 2026-09-30, smoke-test notification 2026-10-07, artifact response end 2026-10-10, artifact notification 2026-11-06."
             }
           ],
           "source": "https://conf.researchr.org/dates/VMCAI-2027",
           "confidence": "high",
-          "notes": "No edition with an upcoming paper submission deadline as of 2026-12-07. VMCAI 2027 (28th edition, 11-12 Jan 2027, Hilton Mexico City Reforma, Mexico City, co-located with POPL 2027) is the most recently announced edition: paper registration (2026-09-23), paper submission (2026-09-30 AoE), notification (2026-11-06) and camera-ready (2026-11-20) have all passed, so no VMCAI 2027 submission deadline remains open; only the conference itself (11-12 Jan 2027) is still upcoming. Re-checked 2026-12-07: the official VMCAI series page (https://conf.researchr.org/series/VMCAI) still lists VMCAI 2027 as the latest edition, https://conf.researchr.org/home/VMCAI-2028 returns 404, the POPL series page (https://conf.researchr.org/series/POPL) still lists POPL 2027 as the latest edition (VMCAI is always co-located with POPL), and aggregators (e.g. journalcompass) confirm the VMCAI 2028 deadline is not yet announced - i.e. no VMCAI 2028 CFP exists. Dates verified on the official Important Dates page; chairs (listed as 'Co-chair' on the papers Organizing Committee page), page limits, submission link and double-blind process verified on the CFP page.",
-          "last_checked": "2026-12-07"
+          "notes": "No edition with an upcoming paper submission deadline as of 2026-12-13. VMCAI 2027 (28th edition, 11-12 Jan 2027, Hilton Mexico City Reforma, Mexico City, co-located with POPL 2027) is the most recently announced edition, and its paper registration (2026-09-23), submission (2026-09-30 AoE), notification (2026-11-06) and camera-ready (2026-11-20) dates have all passed; only the conference itself (11-12 Jan 2027) is still upcoming. Re-checked 2026-12-13: the official VMCAI series page (https://conf.researchr.org/series/VMCAI) still lists VMCAI 2027 as the latest edition, https://conf.researchr.org/home/VMCAI-2028 returns 404, popl28.sigplan.org does not resolve, and the POPL series page (https://conf.researchr.org/series/POPL) still lists POPL 2027 as the latest edition (VMCAI is always co-located with POPL) - i.e. no VMCAI 2028 CFP has been announced. Dates read from the official Important Dates page; chairs (listed as 'Co-chair' on the papers Organizing Committee page), page limits, submission link and double-blind process from the CFP page.",
+          "last_checked": "2026-12-13"
         }
       ]
     }
