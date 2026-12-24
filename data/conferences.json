@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "categories": [
     "Formal methods",
     "Programming languages",
@@ -238,7 +238,7 @@
       "name": "Automated Technology for Verification and Analysis",
       "category": "Formal methods",
       "homepage": null,
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-24",
       "editions": [
         {
           "year": 2026,
@@ -255,7 +255,7 @@
               "cfp": "https://conf.researchr.org/track/aplas-atva-2026/atva-2026#call-Call-for-Papers",
               "submission_link": "https://atva26.hotcrp.com/",
               "page_limit": "18 pages in Springer LNCS format, excluding references (regular papers); tool papers 4-18 pages excl. references",
-              "notes": "Single submission cycle; ALL main-track deadlines already passed (re-verified 2026-12-20 on the official dates page). Titles+abstracts Tue 19 May 2026, full papers Thu 21 May 2026, 23:59 AoE. Two-stage review: early-rejection notification Thu 11 Jun 2026; author response Thu 2 - Thu 9 Jul 2026; notification Thu 23 Jul 2026; camera ready Thu 10 Sep 2026. Double-blind for regular papers, single-blind for tool papers. Non-main-track items on the same official dates page: 'Spotlights of Verification' submissions Thu 15 Oct 2026 (closed; sessions Tue 1 Dec 2026); SRC/Posters poster & revised-extended-abstract deadline Sat 7 Nov 2026 (past; not the ATVA main paper track)."
+              "notes": "Single submission cycle; ALL main-track deadlines already passed (re-verified 2026-12-24 on the official dates page). Titles+abstracts Tue 19 May 2026, full papers Thu 21 May 2026, 23:59 AoE. Two-stage review: early-rejection notification Thu 11 Jun 2026; author response Thu 2 - Thu 9 Jul 2026; notification Thu 23 Jul 2026; camera ready Thu 10 Sep 2026. Double-blind for regular papers, single-blind for tool papers. Non-main-track items on the same official dates page: 'Spotlights of Verification' submissions Thu 15 Oct 2026 (sessions Tue 1 Dec 2026); SRC/Posters poster & revised-extended-abstract deadline Sat 7 Nov 2026 (not the ATVA main paper track)."
             }
           ],
           "source": "https://conf.researchr.org/dates/aplas-atva-2026",
@@ -264,8 +264,8 @@
           "location": "Hong Kong SAR, China (HKUST)",
           "cfp": "https://conf.researchr.org/track/aplas-atva-2026/atva-2026#call-Call-for-Papers",
           "confidence": "high",
-          "notes": "No ATVA edition with an UPCOMING paper-submission deadline as of 2026-12-20; ATVA 2026 (24th edition, co-located with APLAS 2026) remains the most recently announced edition. Re-verified today on the official 'Important Dates' page (conf.researchr.org/dates/aplas-atva-2026): every ATVA Research Papers entry is past/finished - titles+abstracts (19 May 2026), full papers (21 May 2026), early-rejection notification (11 Jun 2026), author response (2-9 Jul 2026), notification (23 Jul 2026), camera-ready (10 Sep 2026), Spotlights submissions (15 Oct 2026), and the main conference itself (Tue 1 - Fri 4 Dec 2026, HKUST), which has now concluded. ATVA 2027 is still NOT announced: conf.researchr.org/home/atva-2027, /home/aplas-atva-2027 and /home/aplas-2027 all return 404; atva-conference.org/2027/ has no content; the official ATVA series page (conf.researchr.org/series/atva) still lists ATVA 2025 as its latest entry and the APLAS series page's latest is APLAS & ATVA 2026; the ATVA steering-committee page lists no future editions; web searches for 'ATVA 2027' / '25th International Symposium on Automated Technology for Verification and Analysis' return nothing relevant, and the curated tracker conferences-computer.science/atva (updated 5 Dec 2026) states 'No call is open'. Based on the series' history, ATVA 2027 deadlines would likely fall around April-May 2027, but nothing is officially announced.",
-          "last_checked": "2026-12-20",
+          "notes": "No ATVA edition with an UPCOMING paper-submission deadline as of 2026-12-24; ATVA 2026 (24th edition, co-located with APLAS 2026) remains the most recently announced edition. Re-verified today on the official 'Important Dates' page (conf.researchr.org/dates/aplas-atva-2026): every ATVA Research Papers entry is past/finished - titles+abstracts (19 May 2026), full papers (21 May 2026), early-rejection notification (11 Jun 2026), author response (2-9 Jul 2026), notification (23 Jul 2026), camera-ready (10 Sep 2026), Spotlights submissions (15 Oct 2026) - and the main conference itself (Tue 1 - Fri 4 Dec 2026, HKUST) has now concluded (site shows 'Program Now Available'). ATVA 2027 is still NOT announced: conf.researchr.org/home/atva-2027, /home/aplas-atva-2027 and /home/aplas-2027 all return 404; the official ATVA series page (conf.researchr.org/series/atva) still lists ATVA 2025 as its latest entry and the APLAS series page's latest is APLAS & ATVA 2026; the ATVA steering-committee page lists no future editions; atva-conference.org serves no usable content; web searches for 'ATVA 2027' / '25th International Symposium on Automated Technology for Verification and Analysis' return nothing relevant; WikiCFP has no ATVA 2027 entry; and the curated tracker conferences-computer.science/atva states 'No call is open. If it runs again and keeps to its habits, expect the next one to close in the same window, for an edition in 2027. But that is this page reading a pattern, not an announcement.' Based on the series' history, ATVA 2027 deadlines would likely fall around late April-May 2027, but nothing is officially announced.",
+          "last_checked": "2026-12-24",
           "pc_chairs": [
             {
               "name": "Lei Bu",
@@ -386,7 +386,7 @@
       "name": "ACM Conference on Computer and Communications Security",
       "category": "SE & security",
       "homepage": "https://www.sigsac.org/ccs.html",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-24",
       "editions": [
         {
           "year": 2027,
@@ -403,7 +403,7 @@
               "cfp": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
               "submission_link": "https://ccs2027a.hotcrp.com/",
               "page_limit": "12 pages ACM sigconf double-column format, excluding bibliography, well-marked appendices and supplementary material",
-              "notes": "NEXT UPCOMING DEADLINE (CCS 2026 in The Hague, Nov 15-19 2026, is closed). Re-verified this run: the official CFP body (read verbatim again) states two review cycles, mandatory registration in the respective HotCRP instance one week before the submission deadline with definitive title/abstract/track/track justification (frozen afterwards), 12-page sigconf limit, max 7 papers per author per cycle, mandatory 'Open Science' appendix (plus 'Ethical Considerations'/'Generative AI Usage' where relevant), all deadlines 11:59 PM AoE (UTC-12), and that Cycle-A rejects may not be resubmitted to Cycle B. The Cycle-A HotCRP instance is live (https://ccs2027a.hotcrp.com/, 'ACM CCS 2027 A ... Submissions are currently closed' - it publishes no dates). The CFP's 'Important Dates' and 'Submission site' sections again lie past the fetch length limit on every route tried this run (direct fetch, r.jina.ai incl. fragment/selector query params, Wayback 20261127032455id_ snapshot - only 2 snapshots exist and both have the same digest, Google Translate proxy, Bing/Mojeek/Ecosia/DDG/Brave searches blocked or useless), so the per-cycle dates remain carried over from an earlier snapshot of that table and could NOT be re-verified; treat as tentative."
+              "notes": "NEXT UPCOMING DEADLINE (CCS 2026, The Hague Nov 15-19 2026, is already past). Re-verified this run on the official CFP (https://www.sigsac.org/ccs/CCS2027/cfp.html, read verbatim again via the direct page, the Google-Translate mirror and r.jina.ai): two review cycles; mandatory registration in the respective HotCRP instance one week before the submission deadline with definitive title/abstract/track/track justification (frozen afterwards); 12-page sigconf limit excluding bibliography, well-marked appendices and supplementary material; max 7 papers per author per cycle; mandatory 'Open Science' appendix (plus 'Ethical Considerations'/'Generative AI Usage' where relevant); all deadlines 11:59 PM AoE (UTC-12); Cycle-A rejects may not be resubmitted to Cycle B. The Cycle-A HotCRP instance is live (https://ccs2027a.hotcrp.com/ = 'ACM CCS 2027 A ... Submissions are currently closed') but publishes no dates. The CFP's 'Important Dates' and 'Submission site' sections again lie past the fetch length limit on every route tried this run (direct fetch, r.jina.ai with/without selector query params, Google Translate proxy, Wayback - blocked by a bot check, Mojeek/Brave/DuckDuckGo/eCosia/INETOL searches blocked), so the per-cycle dates remain carried over from an earlier snapshot of that table and could NOT be re-verified; treat as tentative."
             },
             {
               "name": "Cycle B",
@@ -441,8 +441,8 @@
           "conference_end": "2027-10-15",
           "source": "https://www.sigsac.org/ccs/CCS2027/cfp.html",
           "confidence": "low",
-          "notes": "34th ACM CCS, October 11-15, 2027, Atlanta, USA (re-verified this run on https://www.sigsac.org/ccs/CCS2027/ and its conference-hero component: 'October 11-15, 2027 / Atlanta, USA / Coming Soon'). Official CFP https://www.sigsac.org/ccs/CCS2027/cfp.html re-read this run: two review cycles (Cycle A / Cycle B); 12-page sigconf limit excluding bibliography, well-marked appendices and supplementary material; mandatory HotCRP registration one week before each submission deadline; 7-paper per-author per-cycle cap; mandatory 'Open Science' appendix plus (where relevant) 'Ethical Considerations' and 'Generative AI Usage' appendices; all deadlines 11:59 PM AoE (UTC-12); Cycle-A rejects may not be resubmitted; multi-track format with a required track-justification statement. The CFP itself still lists 'Program Co-Chairs: TBD' and 'Track Chairs: TBD', but the PC chairs were confirmed this run from the official committee page https://www.sigsac.org/ccs/CCS2027/committee.html ('Program Chairs: Zhiqiang Lin - The Ohio State University; Lorenzo Cavallaro - University College London'), consistent with the live Cycle-A HotCRP PC page. Camera-ready dates not announced. Co-located workshop proposals (https://www.sigsac.org/ccs/CCS2027/call-for-workshops.html, deadline March 20, 2027 AoE, submitted by email to ccs27-workshop-chairs@acm.org) are not the main paper track and are therefore excluded as a round. Confidence stays low because the per-cycle Important Dates table could not be re-read this run (page tail beyond the fetch length limit on all routes); the dates are carried over from an earlier snapshot of that table and independent trackers disagree on Cycle A (menghao303: Jan 6 abstract / Jan 13 paper; trybibby: Jan 15 'tentative'; sslab.skku.edu: Jan 14 'expected'), while all agree Cycle B is Apr 21/28 - re-check once the HotCRP instances open.",
-          "last_checked": "2026-12-20",
+          "notes": "34th ACM CCS, October 11-15, 2027, Atlanta, USA (re-verified this run on https://www.sigsac.org/ccs/CCS2027/: 'October 11-15, 2027 / Atlanta, USA / Coming Soon'). Official CFP https://www.sigsac.org/ccs/CCS2027/cfp.html re-read this run: two review cycles (Cycle A / Cycle B); 12-page sigconf limit excluding bibliography, well-marked appendices and supplementary material; mandatory HotCRP registration one week before each submission deadline; 7-paper per-author per-cycle cap; mandatory 'Open Science' appendix plus (where relevant) 'Ethical Considerations' and 'Generative AI Usage' appendices; all deadlines 11:59 PM AoE (UTC-12); Cycle-A rejects may not be resubmitted; multi-track format with a required track-justification statement. The CFP itself still lists 'Program Co-Chairs: TBD' and 'Track Chairs: TBD', but the PC chairs were confirmed this run from the official committee page https://www.sigsac.org/ccs/CCS2027/committee.html ('Program Chairs: Zhiqiang Lin - The Ohio State University; Lorenzo Cavallaro - University College London'). Camera-ready dates not announced. Co-located workshop proposals (https://www.sigsac.org/ccs/CCS2027/call-for-workshops.html) are not the main paper track and are therefore excluded as a round. Confidence stays low because the per-cycle Important Dates table could not be re-read this run (page tail beyond the fetch length limit on all routes; Wayback and all search engines were bot-blocked); the dates are carried over from an earlier snapshot of that table and independent trackers disagree on Cycle A (menghao303: Jan 6 abstract / Jan 13 paper; trybibby: Jan 15 'tentative'; sslab.skku.edu: Jan 14 'expected'), while all agree Cycle B is Apr 21/28 - re-check once the HotCRP instances open.",
+          "last_checked": "2026-12-24",
           "pc_chairs": [
             {
               "name": "Zhiqiang Lin",
@@ -534,24 +534,24 @@
       "name": "International Conference on Concurrency Theory",
       "category": "Logic & theory",
       "homepage": null,
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-24",
       "editions": [
         {
           "year": 2027,
           "rounds": [
             {
               "name": "Main",
-              "abstract_deadline": null,
-              "submission_deadline": null,
-              "rebuttal_start": null,
-              "rebuttal_end": null,
-              "notification": null,
-              "final_version": null,
+              "abstract_deadline": "2027-04-09T23:59",
+              "submission_deadline": "2027-04-16T23:59",
+              "rebuttal_start": "2027-05-26",
+              "rebuttal_end": "2027-05-28",
+              "notification": "2027-06-09",
+              "final_version": "2027-06-21",
               "cfp": "https://confest2027.imtlucca.it/concur/index.html#call-for-papers",
-              "submission_link": null,
-              "page_limit": null,
-              "timezone": null,
-              "notes": "CFP section is live on the official site but lists only submission topics, an AI-tools disclosure policy and an LMCS special issue — no abstract/submission/rebuttal/notification/camera-ready dates, no submission system URL, no page limit. Re-verified on the official site 2026-12-20 (unchanged since the site launched 27 Nov 2026; last news item still 28 Nov 2026). Contact address concur2027@easychair.org hints at EasyChair, but no submission site is announced. Single round; CONCUR is part of the CONFEST 2027 umbrella in Lucca (4-11 Sep 2027: Concurrent Journeys 4-5 Sep, pre-conference workshops 6 Sep, CONCUR 7-10 Sep, QEST+FORMATS 7-9 Sep, post-conference workshops 11 Sep)."
+              "submission_link": "https://easychair.org/conferences?conf=concur2027",
+              "page_limit": "15 pages excluding references and appendices (LIPIcs style)",
+              "timezone": "AoE",
+              "notes": "Single cycle, single-blind; all listed deadlines AoE (site links give 23:59 AoE). Rebuttal period 26-28 May 2027. Proceedings in LIPIcs; special issue of LMCS for selected papers. PC members may submit. EasyChair site (conf=concur2027) exists but currently shows submissions closed/not yet open."
             }
           ],
           "source": "https://confest2027.imtlucca.it/concur/index.html",
@@ -561,8 +561,8 @@
           "conference_end": "2027-09-10",
           "link": "https://confest2027.imtlucca.it/concur/index.html",
           "cfp": "https://confest2027.imtlucca.it/concur/index.html#call-for-papers",
-          "notes": "CONCUR 2026 (37th, Liverpool, 1-4 Sep 2026, part of CONFEST 2026) has already taken place, so CONCUR 2027 (38th) is the next edition; its paper submission deadline is not yet announced, hence all round deadlines are null. Official CONFEST 2027 site (confest2027.imtlucca.it, hosted by IMT School for Advanced Studies Lucca) gives CONCUR 2027 as 7-10 September 2027 in Lucca within CONFEST 2027 (4-11 Sep 2027), PC Chairs Ilaria Castellani (INRIA, France) and Nir Piterman (U. Gothenburg, Sweden), General Chair Mirco Tribastone (IMT Lucca). Cross-checks on 2026-12-20: concurrency-theory.org still lists editions only up to CONCUR 2026, and the CONFEST 2027 site has no 'important dates' page (cfp.html returns 404), i.e. no deadline is announced anywhere. Minor discrepancy: some steering-committee/aggregator listings still show '6-10 September 2027, part of CONQEST 2027'; the official Lucca site (7-10 Sep) is used here. For reference only (NOT announced for 2027), CONCUR 2026's cycle was abstracts 20 Apr, submissions 27 Apr, rebuttal 1-3 Jun, notification 15 Jun, camera-ready 29 Jun, all AoE.",
-          "last_checked": "2026-12-20",
+          "notes": "CONCUR 2027 = 38th International Conference on Concurrency Theory, 7-10 Sep 2027 in Lucca, Italy, hosted within CONFEST 2027 (4-11 Sep 2027, San Francesco Complex, IMT School for Advanced Studies Lucca; Concurrent Journeys 4-5 Sep, pre-conf workshops 6 Sep, QEST+FORMATS 7-9 Sep, post-conf workshops 11 Sep). Important dates were announced on 23 Dec 2026 (CONFEST 2027 news item) and read directly from the official CONCUR 2027 'Important dates' section on 2026-12-24. General Chair: Mirco Tribastone (IMT Lucca). Contact: concur2027@easychair.org.",
+          "last_checked": "2026-12-24",
           "pc_chairs": [
             {
               "name": "Ilaria Castellani",
@@ -658,7 +658,7 @@
       "name": "Computer Science Logic",
       "category": "Logic & theory",
       "homepage": null,
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-24",
       "editions": [
         {
           "year": 2027,
@@ -673,7 +673,7 @@
               "cfp": "https://csl2027.github.io/index.html#call-for-papers",
               "submission_link": "https://form.sdu.dk/CSL2027/",
               "page_limit": "15 pages in LIPIcs style, excluding appendices and references",
-              "notes": "Single cycle, double-blind, LIPIcs proceedings. Official 'Important Dates' on the site: abstract 8 Jul 2026 AoE, paper 15 Jul 2026 AoE, notification 15 Oct 2026 AoE, final version 19 Nov 2026 AoE. HotCRP's enforced deadlines were later (registration Thu 9 Jul 2026 01:59 HST = 8 Jul 23:59 AoE; submission Wed 22 Jul 2026 01:59 HST = 21 Jul 23:59 AoE), i.e. the paper deadline was extended a week past the 15 Jul shown on the site. No author-response/rebuttal period is stated in the CFP. All submission milestones have passed; re-checked 2026-12-20: registration open (University of Sussex online shop, early-bird until 4 Jan 2027 23:59 London time), Program page still 'TBA' and the Accepted Papers section still empty; 4 invited speakers (Pfenning, Kerjean, Dal Lago, Staton); satellite events FICS 2027 (25-26 Jan) and LMW 2027 (25 Jan)."
+              "notes": "Single cycle, double-blind, LIPIcs proceedings. Official 'Important Dates' on the site: abstract 8 Jul 2026 AoE, paper 15 Jul 2026 AoE, notification 15 Oct 2026 AoE, final version 19 Nov 2026 AoE. HotCRP's enforced deadlines were later (registration Thu 9 Jul 2026 01:59 HST = 8 Jul 23:59 AoE; submission Wed 22 Jul 2026 01:59 HST = 21 Jul 23:59 AoE), i.e. the paper deadline was extended a week past the 15 Jul shown on the site. No author-response/rebuttal period is stated in the CFP. All submission milestones have passed; re-checked 2026-12-24: a preliminary programme is now online at https://csl2027.github.io/program.html (contributed talks listed by day, 26-29 Jan 2027, session chairs still 'TBA'; the separate 'Accepted Papers' anchor is still empty), registration open via the University of Sussex online shop with early-bird until 4 Jan 2027 23:59 London time; 4 invited speakers (Pfenning, Kerjean, Dal Lago, Staton); satellite events FICS 2027 (25-26 Jan) and LMW 2027 (25 Jan)."
             }
           ],
           "source": "https://csl2027.github.io/",
@@ -682,8 +682,8 @@
           "conference_start": "2027-01-26",
           "conference_end": "2027-01-29",
           "link": "https://csl2027.github.io/",
-          "notes": "No CSL edition with an upcoming submission deadline as of 2026-12-20: CSL 2026 (Paris, 23-28 Feb 2026) took place, and CSL 2027's paper deadline (15 Jul 2026 AoE per the site; HotCRP enforced 21 Jul 2026 AoE) plus camera-ready (19 Nov 2026) have passed, so CSL 2027 (35th EACSL Annual Conference, University of Sussex, Brighton, 26-29 Jan 2027) is the most recently announced edition, with only the conference itself still upcoming. CSL 2028 is still unannounced: csl2028.github.io returns 404, github.com/csl2028 returns 404, the official EACSL 'CSL Conferences' list (https://www.eacsl.org/csl-conferences/) still ends at 2027, the EACSL Minutes page lists nothing newer than the February 2026 meeting (which reportedly mentions CSL 2028 only as venue Porto, local organisers Joao Barbosa and Sandra Alves: https://www.eacsl.org/wp-content/uploads/2026/03/Minutes2026_EACSL.pdf), the EACSL home page news (Ackermann Award 2026, Alonzo Church Award 2026) carries no CSL 2028 announcement, and conferences-computer.science/csl lists nothing after 2027 and states 'No call is open'. Based on CSL's usual pattern the CSL 2028 call would be expected to close in July 2027, but nothing is announced. PC chairs read from the HotCRP program-committee listing at https://form.sdu.dk/CSL2027/users/pc (both flagged 'chair'); the official site's committee section still renders without names.",
-          "last_checked": "2026-12-20",
+          "notes": "No CSL edition with an upcoming submission deadline as of 2026-12-24: CSL 2026 (Paris, 24-27 Feb 2026, LIPIcs vol. 363) has taken place, and CSL 2027's paper deadline (15 Jul 2026 AoE per the site; HotCRP enforced 21 Jul 2026 AoE) plus camera-ready (19 Nov 2026) have passed, so CSL 2027 (35th EACSL Annual Conference, University of Sussex, Brighton, 26-29 Jan 2027) is the most recently announced edition, with only the conference itself still upcoming (preliminary programme now posted). CSL 2028 is still unannounced: csl2028.github.io returns 404, github.com/csl2028 returns 404, the official EACSL 'CSL Conferences' list (https://www.eacsl.org/csl-conferences/) still ends at '2027 in Brighton', the EACSL home page news carries only the Ackermann Award 2026 and Alonzo Church Award 2026 (no CSL 2028 announcement), the EACSL Minutes page still lists nothing newer than the February 2026 meeting (which reportedly mentions CSL 2028 only as venue Porto with local organisers Joao Barbosa and Sandra Alves: https://www.eacsl.org/wp-content/uploads/2026/03/Minutes2026_EACSL.pdf), and an EACSL site search for '2028' only hits the Organization page (board terms ending at 'CSL 2028'). Based on CSL's usual pattern the CSL 2028 call would be expected to close in July 2027, but nothing is announced. PC chairs read from the HotCRP program-committee listing at https://form.sdu.dk/CSL2027/users/pc (both flagged 'chair'); the official site's committee section still renders without names.",
+          "last_checked": "2026-12-24",
           "pc_chairs": [
             {
               "name": "Corina Cîrstea",
@@ -786,8 +786,8 @@
               "final_version": "2026-12-16",
               "cfp": "https://www.date-conference.com/call-for-papers",
               "submission_link": "https://softconf.com/date27/conference/",
-              "page_limit": "Regular papers: 6 pages + 1 extra page exclusively for references (IEEE conference format, double-blind); extended abstracts: 2 pages + 1 page for references",
-              "notes": "Research papers (D/A/T/E tracks). Mandatory abstract 13 Sep 2026 and final paper 20 Sep 2026 AoE (23:59:59 GMT-12, strict, no extensions) — both closed. Notification 23 Nov 2026 issued (accepted regular/extended-abstract submission IDs published on the site); camera-ready + author registration 16 Dec 2026 AoE also now past. Optional short pitch video 22 Jan 2027 AoE still upcoming. DATE has no author-response/rebuttal phase; the TPC may downgrade submissions to extended abstracts."
+              "page_limit": "Regular papers: 6 pages + 1 extra page exclusively for references; extended abstracts: 2 pages + 1 page for references (IEEE conference format, double-blind)",
+              "notes": "Research papers, D/A/T/E tracks. Mandatory abstract 13 Sep 2026 and final paper 20 Sep 2026 AoE (23:59:59 GMT-12, strict, no extensions) — both closed. Notification 23 Nov 2026 issued (accepted regular/extended-abstract submission IDs published on the site); camera-ready + full author registration 16 Dec 2026 AoE also now past. Optional short pitch video 22 Jan 2027 AoE still upcoming. DATE has no author-response/rebuttal phase; the TPC may downgrade submissions to extended abstracts."
             },
             {
               "name": "Late Breaking Results",
@@ -820,11 +820,11 @@
           ],
           "source": "https://www.date-conference.com/call-for-papers",
           "confidence": "high",
-          "notes": "DATE 2027 = 30th (anniversary) edition, 22-24 March 2027, ICD International Congress Center, Dresden, Germany. General Chair Robert Wille (TU Munich); Programme (PC) Chair Lukas Sekanina (Brno Univ. of Technology, CZ); Vice Programme Chair Nele Mentens (KU Leuven/Leiden) — per official DEC page. All deadlines AoE (23:59:59 GMT-12), strict, no extensions. Re-checked 20 Dec 2026 on the official site: no DATE 2027 paper-submission call is open any more — research papers closed 20 Sep 2026, Multi-Partner Projects 25 Oct 2026, Late Breaking Results 29 Nov 2026, and the YPP PhD Forum (extended from 30 Nov to Sun 6 Dec 2026 AoE) has also closed; the camera-ready/author-registration deadline of 16 Dec 2026 AoE has passed as well. Remaining upcoming items are non-submission or non-main-track: Career Fair and University Fair submissions 15 Jan 2027, LBR notification 13 Jan 2027, focus-session optional paper submission 17 Jan 2027 (notification 31 Jan, camera-ready 14 Feb 2027), optional short pitch videos 22 Jan 2027, LBR camera-ready 29 Jan 2027. No DATE 2028 edition, venue, dates or CFP have been announced: the official site, the EDAA news page (which lists only 'DATE 2027, Dresden, 22-24 March 2027') and even the date28.date-conference.com subdomain still serve the DATE 2027 site — so DATE 2027 remains the most recently announced edition. Its next-cycle (2028) call is expected around spring/summer 2027 (research-paper deadline typically mid-September).",
-          "last_checked": "2026-12-20"
+          "notes": "DATE 2027 = 30th (anniversary) edition, 22-24 March 2027, ICD International Congress Center, Dresden, Germany. General Chair Robert Wille (TU Munich); Programme (PC) Chair Lukas Sekanina (Brno Univ. of Technology, CZ); Vice Programme Chair Nele Mentens (KU Leuven/Leiden) — per official DEC page. All deadlines AoE (23:59:59 GMT-12), strict, no extensions. Re-checked 24 Dec 2026 on the official site: no DATE 2027 paper-submission call is open any more — research papers closed 20 Sep 2026, Multi-Partner Projects 25 Oct 2026, Late Breaking Results 29 Nov 2026, and the YPP PhD Forum (extended from 30 Nov to Sun 6 Dec 2026 AoE) has also closed; the camera-ready/author-registration deadline of 16 Dec 2026 AoE has passed as well. Remaining upcoming items are non-submission or non-main-track: Career Fair and University Fair submissions 15 Jan 2027, LBR notification 13 Jan 2027, focus-session optional paper submission 17 Jan 2027 (notification 31 Jan, camera-ready 14 Feb 2027), optional short pitch videos 22 Jan 2027, LBR camera-ready 29 Jan 2027, LBR author registration 4 Feb 2027. No DATE 2028 edition, venue, dates or CFP have been announced: the official site, the EDAA news page (which lists only 'DATE 2027, Dresden, 22-24 March 2027') and even the date28.date-conference.com subdomain still serve the DATE 2027 site — so DATE 2027 remains the most recently announced edition. Its next-cycle (2028) call is expected around spring/summer 2027 (research-paper deadline typically mid-September).",
+          "last_checked": "2026-12-24"
         }
       ],
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "dlt",
@@ -1165,7 +1165,7 @@
       "name": "International Colloquium on Automata, Languages and Programming",
       "category": "Logic & theory",
       "homepage": null,
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-24",
       "editions": [
         {
           "year": 2027,
@@ -1203,8 +1203,8 @@
               "final_version": null,
               "cfp": "https://2027.icalp.org/track-a/",
               "submission_link": "https://icalp27-a.hotcrp.com/",
-              "page_limit": "No page limit; the initial ten pages after the title page must present the merits/contributions/key ideas, material beyond that (plus abstract and references) read at the committee's discretion; pdflatex mandatory",
-              "notes": "UPCOMING deadline. Official Track A page: submission deadline February 10, 2027 (AoE); author notification April 20, 2027. No abstract deadline and no formal rebuttal phase — instead the chairs may optionally invite authors to a short online clarification conversation. Camera-ready/early-registration dates not stated. Lightweight double-blind (names visible to PC chairs, single-blind after decisions); max 2.5 papers' worth of submissions per author; authors expected to contribute to reviewing; AI-assisted reviewing permitted if authors permit it and an AI methodology section is included. CFP says 'the submission server will be announced before submissions open'; HotCRP https://icalp27-a.hotcrp.com/ already exists and currently reads 'Submissions are currently closed' (no dates posted yet)."
+              "page_limit": "No page limit; the first ten pages after the title page must present the merits/contributions/key ideas, material beyond that (plus abstract and references) read at the committee's discretion; pdflatex mandatory",
+              "notes": "UPCOMING. Official Track A page: submission deadline February 10, 2027 (AoE); author notification April 20, 2027. No abstract deadline and no formal rebuttal phase — the chairs may optionally invite authors to a short online clarification conversation. Camera-ready/early-registration dates not stated. Lightweight double-blind (names visible to PC chairs, single-blind after decisions); cap of 2.5 papers' worth of submissions per author; authors expected to contribute to reviewing; AI-assisted reviewing permitted if authors permit it and an AI methodology section is included. HotCRP https://icalp27-a.hotcrp.com/ is live but reads 'Submissions are currently closed' (submissions not yet open)."
             },
             {
               "name": "Track B (Automata, Logic, Semantics and Theory of Programming) — Round 1",
@@ -1275,12 +1275,40 @@
               "submission_link": null,
               "page_limit": "No page limit (Track B guidelines); first ten pages after the title page are the core",
               "notes": "Re-checked 2026-12-16: the official Track B page still lists Submissions / Rebuttal / Author notification / Camera-ready / Early registration for the second round as TBA. EATCS 'Future ICALPs' says 'February 2027 (second round, date to be decided)'. No round-2 HotCRP site yet. A paper may be submitted to only one of the two Track B rounds."
+            },
+            {
+              "name": "Track B (Automata, Logic, Semantics and Theory of Programming) — Round 2",
+              "abstract_deadline": null,
+              "submission_deadline": "2027-02-10",
+              "timezone": "AoE",
+              "rebuttal_start": "2027-04-01",
+              "rebuttal_end": "2027-04-05",
+              "notification": "2027-04-20",
+              "final_version": null,
+              "cfp": "https://2027.icalp.org/track-b/",
+              "submission_link": null,
+              "page_limit": "No page limit; LIPIcs class recommended; material other than the title page, abstract, references and the first ten pages read at the committee's discretion",
+              "notes": "NEWLY ANNOUNCED (was TBA in December 2026): official Track B page now lists second round — submission deadline February 10, 2027 (AoE), rebuttal April 1–5, 2027, author notification April 20, 2027. Camera-ready and early registration not stated. Double-blind with rebuttal; a paper may be submitted to only one of the two Track B rounds and round-1 rejections cannot be resubmitted. Round-2 HotCRP server not yet created (icalp27-b2.hotcrp.com is 404); the site says the server will be announced before submissions open."
+            },
+            {
+              "name": "Track B — Round 1 (closed)",
+              "abstract_deadline": null,
+              "submission_deadline": "2026-09-15",
+              "timezone": "AoE",
+              "rebuttal_start": "2026-11-05",
+              "rebuttal_end": "2026-11-09",
+              "notification": "2026-12-08",
+              "final_version": null,
+              "cfp": "https://2027.icalp.org/track-b/round-1/",
+              "submission_link": "https://icalp27-b.hotcrp.com/",
+              "page_limit": "No page limit; LIPIcs class recommended; first ten pages after the title page are the core",
+              "notes": "Closed: HotCRP title now reads 'Track B, Round 1 (Selection Closed)' and shows '29 of 110 submissions accepted'; accepted papers are listed on https://2027.icalp.org/accepted-papers/. Round-1 CFP page is marked OBSOLETE; first-round decision was final (no carry-over to round 2)."
             }
           ],
-          "source": "https://2027.icalp.org/track-a/",
+          "source": "https://2027.icalp.org/track-b/",
           "confidence": "high",
-          "notes": "54th EATCS ICALP, hosted by Jagiellonian University and PTM, Kraków, 5–9 July 2027 (workshop day Sun 4 July 2027; workshops are not a paper track, so not listed as a round). Verified 2026-12-20 directly on the official site (home, Track A, Track B, committees) plus both HotCRP sites and EATCS 'Future ICALPs'; icalp.uj.edu.pl mirrors https://2027.icalp.org/. The next upcoming submission deadline is Track A, 10 February 2027 AoE (EATCS still shows Track A as 'to be decided' — the official site is more current). Track B uses a two-round process for the first time; Track A has a single round. Conference dates 5–9 July 2027 are firm. Track A PC membership other than the two co-chairs is still 'TBA'.",
-          "last_checked": "2026-12-20",
+          "notes": "54th EATCS ICALP, hosted by Jagiellonian University and PTM, Kraków, 5–9 July 2027 (workshops are not a paper track, so not listed as a round). Verified 2026-12-24 directly on the official site (home, Track A, Track B, Track B Round 1 archive, committees, accepted papers) plus both HotCRP sites; icalp.uj.edu.pl mirrors https://2027.icalp.org/. The next upcoming submission deadlines are 10 February 2027 (AoE) for BOTH Track A (single round) and Track B Round 2, with notification 20 April 2027 for both. Track B uses a two-round process for the first time; Track A has a single round. Track A PC membership other than the two co-chairs is still 'TBA'.",
+          "last_checked": "2026-12-24",
           "link": "https://2027.icalp.org/"
         }
       ]
@@ -1322,16 +1350,16 @@
               "cfp": "https://iccad.com/2026/authors/call-for-papers",
               "submission_link": "https://iccad2026.hotcrp.com/",
               "page_limit": "8 pages in double-column ACM format (incl. abstract, figures, tables) + 1 additional page for references only; camera-ready 6 pages free with up to 2 purchasable extra content pages (max 8+1)",
-              "notes": "Official CFP 'Important Submission Dates' re-read today (2026-12-20): Apr 07 abstract submissions; Apr 14 regular paper submissions and proposal submissions (workshops, tutorials, special sessions, panels); Jun 08 workshop notifications; Jun 10 reviews shared with authors for rebuttals; Jun 15 tutorial/special-session/panel notifications; Jun 20 author rebuttal submissions; Jul 11 regular paper notifications; Sep 04 author registration deadline and camera-ready submission (marked 'EXTENDED'). Two-stage with mandatory abstract; double-blind. All main-track deadlines have passed and the conference itself concluded Nov 8-12, 2026."
+              "notes": "Official CFP 'Important Submission Dates' re-read today (2026-12-24): Apr 07 abstract submissions; Apr 14 regular paper submissions and proposal submissions (workshops, tutorials, special sessions, panels); Jun 08 workshop notifications; Jun 10 reviews shared with authors for rebuttals; Jun 15 tutorial/special-session/panel notifications; Jun 20 author rebuttal submissions; Jul 11 regular paper notifications; Sep 04 author registration deadline and camera-ready submission (marked 'EXTENDED'). Two-stage with mandatory abstract; double-blind. All main-track deadlines have passed and the conference itself concluded Nov 8-12, 2026."
             }
           ],
           "source": "https://iccad.com/2026/authors/call-for-papers",
           "confidence": "high",
-          "notes": "No ICCAD (IEEE/ACM International Conference on Computer-Aided Design) edition with an upcoming paper-submission deadline exists, so the most recently announced edition, ICCAD 2026 (San Jose, CA, Nov 8-12, 2026), is reported. Its paper deadline (Apr 14, 2026 AoE) passed and the conference concluded Nov 12, 2026. ICCAD 2027 is still NOT announced as of 2026-12-20 - re-verified today: https://iccad.com/ and https://iccad.com/2027 and https://iccad.com/2027/ all still serve/redirect to the 2026 site (2027 paths return HTTP 404), iccad2027.org does not resolve (DNS failure), the iccad.com homepage still reads 'November 8-12, 2026 | San Jose, California, USA' and 'Thank you for attending ICCAD 2026 - we hope to see you again next year!', and the official history page (https://iccad.com/2026/history, read today) still ends with ICCAD 2025 (Munich, Oct 26-30, 2025) with no 2027 entry. The official executive committee page (read today) lists only the 2026 leadership (General Chair Deming Chen, University of Illinois; Program Chair Ismail S. K. Bustany, AMD; Vice Program Chair Tsung-Yi Ho, CUHK) and no 2027 organizers; ICCAD lists no separate 'PC chairs' role, so the Program/Vice Program Chairs are reported. ACM SIGDA (sigda.org) and IEEE CEDA (eda.org) sites are behind bot verification and could not be read today, and web search was rate-limited, so no aggregator confirmation of an ICCAD 2027 announcement was possible; nothing indicates an ICCAD 2027 CFP exists yet. ICCAD customarily announces the next year's venue/CFP at or shortly after the current conference, with abstract/paper deadlines in April, so an ICCAD 2027 CFP is expected in early 2027. All 2026 dates were verified on the official CFP page.",
-          "last_checked": "2026-12-20"
+          "notes": "No ICCAD (IEEE/ACM International Conference on Computer-Aided Design) edition with an upcoming paper-submission deadline exists, so the most recently announced edition, ICCAD 2026 (San Jose, CA, Nov 8-12, 2026), is reported. Its paper deadline (Apr 14, 2026 AoE) passed and the conference concluded Nov 12, 2026. ICCAD 2027 is still NOT announced as of 2026-12-24 - re-verified today: https://iccad.com/ still redirects to the 2026 site reading 'November 8-12, 2026 | San Jose, California, USA' and 'Thank you for attending ICCAD 2026 - we hope to see you again next year!'; https://iccad.com/2027 returns HTTP 404; the official history page (https://iccad.com/2026/history, read today) still ends with ICCAD 2025 (Munich, Oct 26-30, 2025) with no 2027 entry; the executive committee page (read today) lists only the 2026 leadership (General Chair Deming Chen, University of Illinois; Program Chair Ismail S. K. Bustany, AMD; Vice Program Chair Tsung-Yi Ho, CUHK) and no 2027 organizers; iccad2027.org and iccad2027.com do not resolve (DNS failure). ACM SIGDA (https://www.sigda.org/, read today) still lists ICCAD'26 (Nov 8-12, 2026, San Jose) as its latest ICCAD with 'Upcoming Events: No upcoming events', and no ICCAD 2027 entry; IEEE CEDA/IEEE CASS calendar pages could not be reached (404) and the built-in web_search tool was rate-limited (only generic Bing results, which showed no ICCAD 2027 site - the only 'ICCAD 2027' hit is the unrelated International Conference on Control, Automation & Computing, iccad-conf.com). ICCAD lists no separate 'PC chairs' role, so the Program/Vice Program Chairs are reported. ICCAD customarily announces the next year's venue/CFP at or shortly after the current conference, with abstract/paper deadlines in April, so an ICCAD 2027 CFP is expected in early 2027. All 2026 dates were verified on the official CFP page.",
+          "last_checked": "2026-12-24"
         }
       ],
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-24"
     },
     {
       "id": "icfp",
@@ -2736,7 +2764,7 @@
       "name": "Symposium on Theoretical Aspects of Computer Science",
       "category": "Logic & theory",
       "homepage": null,
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-24",
       "editions": [
         {
           "year": 2027,
@@ -2749,11 +2777,11 @@
               "rebuttal_start": "2026-11-30",
               "rebuttal_end": "2026-12-03",
               "notification": "2026-12-22",
-              "final_version": null,
+              "final_version": "2027-01-10",
               "cfp": "https://events.gwdg.de/event/1460/page/476-submissions",
               "submission_link": "https://easychair.org/conferences/?conf=stacs2027",
               "page_limit": "At most 15 pages in LIPIcs format, excluding title page, references and appendix (extended abstract or full paper)",
-              "notes": "Single submission cycle; two tracks (A: algorithms/data structures/complexity; B: automata/logic/semantics/theory of programming) share the same deadline. Lightweight double-blind; rebuttals via EasyChair. Official 'Important Dates' (all AoE, UTC-12:00): paper submission October 11, 23:59; Rebuttal November 30 - December 3; Notification December 22; Final Version TBA; Early Bird Registration TBA. No abstract deadline announced. Re-checked 2026-12-20: submission deadline (11 Oct 2026 AoE) and rebuttal window (30 Nov - 3 Dec 2026) have passed; notification 22 Dec 2026 is still upcoming; camera-ready still TBA ('more information will be provided after the notification' per the Accepted Papers page, which still lists no papers); Registration page still just 'TBA.'. STACS 2028 remains unannounced (series site still lists STACS 2027 as Next Conference; past list stops at STACS 2026 Grenoble; no 'STACS 2028' results in web searches), so STACS 2027 is reported as the most recently announced edition."
+              "notes": "Single submission cycle; two tracks (A: algorithms/data structures/complexity; B: automata/logic/semantics/theory of programming) share the same deadline. Lightweight double-blind; rebuttals via EasyChair. Official 'Important Dates' (all AoE, UTC-12:00): paper submission October 11, 23:59, 2026; Rebuttal November 30 - December 3, 2026; Notification December 22, 2026; Final Version January 10, 2027; Early Bird Registration until February 28, 2027. No abstract deadline. Re-checked 2026-12-24: submission, rebuttal and notification are all past; the Accepted Papers page is now populated (Track A and Track B lists published) and the Overview page now states the camera-ready deadline 10 Jan 2027 (previously TBA). Registration page still says 'registration will be open here: [..]' and gives early-bird fees (380/330 EUR); note its text 'Early bird registration: until 28.7.2027' contradicts the Overview page's 28 February 2027 (likely a typo)."
             }
           ],
           "location": "Göttingen, Germany",
@@ -2781,8 +2809,8 @@
           ],
           "source": "https://events.gwdg.de/event/1460/overview (official STACS 2027 Indico site; series site https://www.stacs-conf.org/ points to https://stacs2027.uni-goettingen.de/ -> this Indico event)",
           "confidence": "high",
-          "notes": "44th International Symposium on Theoretical Aspects of Computer Science (STACS 2027), Alte Mensa, Wilhelmsplatz 3, Göttingen, Germany, 8-12 March 2027; proceedings in LIPIcs. Dates read directly from the official Overview page; submission details from the Submissions page (which serves as the CFP - there is no separate CFP page); PC co-chairs from the Program Committees page and cross-checked with https://www.stacs-conf.org/. STACS 2028 is NOT announced (re-verified 2026-12-20): the series site still lists STACS 2027 as 'Next Conference' (March 8-12, 2027, Göttingen), its past-conferences list stops at STACS 2026 (Grenoble), the steering-committee page names no future venue, and web searches for 'STACS 2028' return no relevant results. Since the STACS 2027 submission deadline (11 Oct 2026 AoE) has passed and no later edition is announced, STACS 2027 is reported as the most recently announced edition; its notification (22 Dec 2026) is still upcoming and the camera-ready date is not yet published.",
-          "last_checked": "2026-12-20"
+          "notes": "44th International Symposium on Theoretical Aspects of Computer Science (STACS 2027), Alte Mensa, Wilhelmsplatz 3, Göttingen, Germany, 8-12 March 2027; proceedings in LIPIcs. Dates read directly from the official Overview page; submission details from the Submissions page (which serves as the CFP - there is no separate CFP page); PC co-chairs from the Program Committees page and cross-checked with https://www.stacs-conf.org/. STACS 2028 is still NOT announced (re-verified 2026-12-24): the series site still lists STACS 2027 as 'Next Conference' (March 8-12, 2027, Göttingen), its past-conferences list stops at STACS 2026 (Grenoble), and the steering-committee page names no future venue (web search tools were rate-limited today, so the check relied on the official series pages). Since the STACS 2027 submission deadline (11 Oct 2026 AoE) has passed and no later edition is announced, STACS 2027 is reported as the most recently announced edition; its remaining upcoming milestone is the camera-ready (10 Jan 2027).",
+          "last_checked": "2026-12-24"
         }
       ]
     },
@@ -2792,7 +2820,7 @@
       "name": "Tools and Algorithms for the Construction and Analysis of Systems",
       "category": "Formal methods",
       "homepage": "https://etaps.org/",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-24",
       "editions": [
         {
           "year": 2027,
@@ -2824,13 +2852,13 @@
               "cfp": "https://etaps.org/2027/cfp/",
               "submission_link": "https://easychair.org/conferences/?conf=tacas27",
               "page_limit": "18 pages LNCS excl. references (+ optional appendix) for research / case-study / regular tool papers; 6 pages (+ optional appendix) for tool-demonstration papers; max 5 papers per author",
-              "notes": "Single cycle; no abstract deadline. All dates AoE and declared firm ('will not be extended'). Passed: paper submission Thu 15 Oct 2026; mandatory artifact submission (tool / tool-demo papers) Thu 29 Oct 2026; author rebuttal Mon-Wed 7-9 Dec 2026 (now closed as of 20 Dec 2026). Upcoming: paper notification + mandatory-artifact notification Tue 22 Dec 2026; voluntary artifact submission (research / case-study papers) Mon 11 Jan 2027; camera-ready final version Mon 25 Jan 2027; voluntary artifact notification Thu 11 Feb 2027. Satellite events 10-11 Apr 2027, main conferences 12-15 Apr 2027. Double-blind reviewing for regular research papers only; proceedings Springer LNCS/ARCoSS, gold open access."
+              "notes": "Single cycle; no abstract deadline. All dates AoE and declared firm ('will not be extended'). Passed: paper submission Thu 15 Oct 2026; mandatory artifact submission (tool / tool-demo papers) Thu 29 Oct 2026; author rebuttal Mon-Wed 7-9 Dec 2026; paper + mandatory-artifact notification Tue 22 Dec 2026. Upcoming: voluntary artifact submission (research / case-study papers) Mon 11 Jan 2027; camera-ready final version Mon 25 Jan 2027; voluntary artifact notification Thu 11 Feb 2027. Satellite events 10-11 Apr 2027, main conferences 12-15 Apr 2027. Double-blind reviewing for regular research papers only; proceedings Springer LNCS/ARCoSS, gold open access."
             }
           ],
           "source": "https://etaps.org/2027/cfp/",
           "confidence": "high",
-          "notes": "TACAS 2027 = 33rd edition, held within ETAPS 2027 in Copenhagen, Denmark (satellite events 10-11 April, main conferences 12-15 April 2027). Re-verified today (2026-12-20) on the official ETAPS 2027 joint CFP important-dates table (TACAS column: submission Oct 15; mandatory artifact Oct 29; rebuttal Dec 7-9; notification Dec 22; voluntary artifact Jan 11 / Feb 11; final version Jan 25; EasyChair link tacas27; 18pp/6pp limits) and the TACAS 2027 conference page (PC chairs + affiliations, four submission categories, artifact evaluation, COI rules). NO TACAS edition with an upcoming paper-submission deadline exists: TACAS 2027's deadline passed 15 Oct 2026, and TACAS/ETAPS 2028 is not yet announced - etaps.org/2028 is still only a placeholder announcing ETAPS 2028 in Karlsruhe, Germany, 2-7 April 2028 (organised by KIT); etaps.org/2028/cfp and etaps.org/2028/conferences/tacas return 404; tacas.info and the ETAPS 'about TACAS' page still point to the 2027 website as the current edition; the ETAPS blog's latest post is 4 Nov 2026 with no 2028 CFP news. Hence TACAS 2027 is reported as the most recently announced edition. TACAS 2028 dates and PC chairs are not officially stated (a mid-October 2027 deadline would fit the usual ETAPS pattern but is not announced).",
-          "last_checked": "2026-12-20"
+          "notes": "TACAS 2027 = 33rd edition, within ETAPS 2027 in Copenhagen, Denmark (satellite events 10-11 April, main conferences 12-15 April 2027). Re-verified today (2026-12-24) on the official ETAPS 2027 joint CFP important-dates table (TACAS column: submission Oct 15; mandatory artifact Oct 29; rebuttal Dec 7-9; notification Dec 22; voluntary artifact Jan 11 / Feb 11; final version Jan 25; EasyChair tacas27; 18pp/6pp limits) and the TACAS 2027 conference page (PC chairs + affiliations, four submission categories, mandatory/voluntary artifact evaluation, COI rules). NO TACAS edition with an upcoming paper-submission deadline exists: TACAS 2027's deadline passed 15 Oct 2026, and TACAS/ETAPS 2028 is not yet announced - etaps.org/2028 is still only a placeholder announcing ETAPS 2028 in Karlsruhe, Germany, 2-7 April 2028 (organised by KIT) telling visitors to check ETAPS 2027 for current news; etaps.org/2028/cfp, /2028/tacas and /2028/important-dates return 404; tacas.info lists no next edition; the ETAPS blog's newest post (21 Dec 2026) is a Test-of-Time interview with no 2028 CFP news. Hence TACAS 2027 is reported as the most recently announced edition. TACAS 2028 dates and PC chairs are not officially stated (a mid-October 2027 deadline would fit the usual ETAPS pattern but is not announced).",
+          "last_checked": "2026-12-24"
         }
       ]
     },
