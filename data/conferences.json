@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "categories": [
     "Formal methods",
     "Programming languages",
@@ -338,13 +338,13 @@
       "name": "Computer Aided Verification",
       "category": "Formal methods",
       "homepage": "http://i-cav.org/",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-30",
       "editions": [
         {
           "year": 2027,
           "link": "https://conferences.i-cav.org/2027/",
           "cfp": "https://conferences.i-cav.org/2027/cfp/",
-          "location": "Amsterdam, The Netherlands (KIT)",
+          "location": "Amsterdam, The Netherlands (KIT — Royal Tropical Institute)",
           "conference_start": "2027-07-19",
           "conference_end": "2027-07-23",
           "rounds": [
@@ -358,15 +358,15 @@
               "notification": "2027-04-23",
               "final_version": "2027-05-18",
               "cfp": "https://conferences.i-cav.org/2027/cfp/",
-              "submission_link": null,
-              "page_limit": "18 pages LNCS excl. references and appendices (regular and tool papers); 10 pages for application/industrial/case-study papers; camera-ready up to 20 pages (12 for application papers)",
-              "notes": "39th CAV. Single cycle, two-stage review: 2 reviews in stage 1, early-rejection notification 2027-03-04; only papers advancing to stage 2 receive an author-response (rebuttal) option, 5-8 Apr 2027. No separate abstract deadline announced. Submissions via HotCRP (link to be added to the CFP once available). Max 5 submissions per author across all categories. Regular papers double-blind; tool and application papers single-blind. Artifact registration: tool papers 2027-03-08 (mandatory for tool papers), non-tool papers 2027-04-26. Early registration deadline 2027-05-18. Conference incl. workshops 19-23 Jul 2027; main conference 21-23 Jul 2027."
+              "submission_link": "https://cav2027.hotcrp.com/",
+              "page_limit": "18 pages LNCS excl. references, appendices, data-availability statement and AI declaration (regular and tool papers); 10 pages for application/industrial/case-study papers; camera-ready up to 20 pages (12 for application papers)",
+              "notes": "39th CAV. Single cycle, two-stage review: 2 reviews in stage 1, early-rejection notification 2027-03-04; only papers advancing to stage 2 get an author-response (rebuttal) option, 5-8 Apr 2027. Explicitly stated: no separate abstract deadline. Submissions via HotCRP (cav2027.hotcrp.com). Max 5 submissions per author over all three categories. Regular papers double-blind; tool and application papers single-blind. Artifact registration: tool papers 2027-03-08 (mandatory for tool papers), non-tool papers 2027-04-26. Early registration deadline 2027-05-18. Site dates incl. workshops 19-23 Jul 2027; main conference 21-23 Jul 2027."
             }
           ],
           "source": "https://conferences.i-cav.org/2027/cfp/",
           "confidence": "high",
-          "notes": "All dates read from the official CAV 2027 CFP and homepage (CFP updated 22 Sep 2026; homepage updated 19 Nov 2026; committee pages updated 3 Nov 2026). PC chairs also serve as general chairs per the organizing committee page. CAV 2026 (Istanbul, July 2026) has already been held, so CAV 2027 is the next edition with an upcoming deadline (20 Jan 2027 AoE).",
-          "last_checked": "2026-11-30",
+          "notes": "All dates read directly from the official CAV 2027 CFP (page updated 9 Dec 2026) and homepage (updated 22 Dec 2026); submission instructions confirm 'There is no separate abstract deadline' and the HotCRP link. CAV 2026 (Istanbul, July 2026) has already taken place, so CAV 2027 is the next edition, with submission deadline 20 Jan 2027 AoE.",
+          "last_checked": "2026-12-30",
           "pc_chairs": [
             {
               "name": "Marieke Huisman",
@@ -1367,7 +1367,7 @@
       "name": "International Conference on Functional Programming",
       "category": "Programming languages",
       "homepage": "https://www.sigplan.org/Conferences/ICFP/",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-30",
       "editions": [
         {
           "year": 2027,
@@ -1400,8 +1400,8 @@
           ],
           "source": "https://icfp27.sigplan.org/dates",
           "confidence": "high",
-          "notes": "Re-verified 2026-11-30 on the official site (icfp27.sigplan.org homepage, /dates, CFP track page, PC page). ICFP 2026 (Indianapolis, 24-29 Aug 2026) has already taken place, so ICFP 2027 is the next edition with an upcoming deadline (25 Feb 2027 AoE). Site lists the whole period Sun 26 Sep - Fri 1 Oct 2027; main conference Mon-Wed 27-29 Sep 2027, co-located events Sun 26 Sep and Thu/Fri 30 Sep-1 Oct. The official site lists Steve Zdancewic as 'Program Chair' (the PC page shows him heading the Program Committee); Éric Tanter (University of Chile) is listed as Associate Chair and is not counted as PC chair.",
-          "last_checked": "2026-11-30"
+          "notes": "Re-verified 2026-12-30 on the official site (icfp27.sigplan.org homepage, /dates, CFP track page, PC page). ICFP 2026 (Indianapolis, 24-29 Aug 2026) has already taken place, so ICFP 2027 is the next edition with an upcoming deadline (25 Feb 2027 AoE); no ICFP 2028 site/CFP exists yet. Site lists the whole period Sun 26 Sep - Fri 1 Oct 2027; main conference Mon-Wed 27-29 Sep 2027, co-located events Sun 26 Sep and Thu/Fri 30 Sep-1 Oct. Venue: Van der Valk Hotel Nijmegen. The official PC page lists Steve Zdancewic as 'Program Chair' heading the Program Committee; Éric Tanter (University of Chile) is listed as Associate Chair and is not counted as PC chair. Other listed dates on the site (workshop proposals 5 Feb 2027, tutorial proposals 2 Jul 2027) are not main-track rounds.",
+          "last_checked": "2026-12-30"
         }
       ]
     },
@@ -1421,20 +1421,16 @@
           "conference_end": "2027-04-30",
           "pc_chairs": [
             {
-              "name": "Jacob Andreas",
-              "affiliation": null
+              "name": "Jacob Andreas"
             },
             {
-              "name": "Guy Van den Broeck",
-              "affiliation": null
+              "name": "Guy Van den Broeck"
             },
             {
-              "name": "Andrej Risteski",
-              "affiliation": null
+              "name": "Andrej Risteski"
             },
             {
-              "name": "Stella Yu",
-              "affiliation": null
+              "name": "Stella Yu"
             }
           ],
           "rounds": [
@@ -1450,16 +1446,16 @@
               "cfp": "https://iclr.cc/Conferences/2027/CallForPapers",
               "submission_link": "https://openreview.net/group?id=ICLR.cc/2027/Conference",
               "page_limit": "9 pages main text at submission; 10 pages during discussion/rebuttal and camera-ready; references excluded (unlimited); appendices unlimited",
-              "notes": "Single-cycle conference. CFP: all key times UTC-12h (AoE). Timeline per CFP/Author Guidelines: reviews released Nov 5, 2026; public author-reviewer discussion Nov 5-18, 2026 (papers revisable until Nov 18); reviewer-AC private discussion/meta-reviewing Nov 19-Dec 16, 2026; final decisions Dec 16, 2026 (all now passed). No camera-ready date published: instructions emailed mid-February 2027, 10-page main-text limit. Abstract deadline mandatory (no author additions/removals after it; author order editable until full-paper deadline). Quotas: max 20 papers per author; max 1 paper per author when no co-author is a qualified reciprocal reviewer; authors on 3+ papers must review 6 papers; each submission needs one author registered to review 3 papers. As of 2026-12-26 the whole main-track review cycle is complete; upcoming items on the site: careers site and registration opened Dec 23, 2026, camera-ready instructions mid-Feb 2027, conference Apr 26-30, 2027. Adjacent (NOT main track) workshop dates: proposal deadline 9 Oct 2026 (passed), workshop acceptance notification 7 Dec 2026, suggested workshop contributions 1 Feb 2027, workshop accepted-paper notification 26 Feb 2027."
+              "notes": "Single-cycle conference. CFP: all key times UTC-12h (AoE). Timeline per CFP/Author Guidelines: reviews released Nov 5, 2026; public author-reviewer discussion Nov 5-18, 2026 (papers revisable until Nov 18); reviewer-AC private discussion/meta-reviewing Nov 19-Dec 16, 2026; final decisions Dec 16, 2026 (all now passed). No camera-ready date published: instructions emailed mid-February 2027, 10-page main-text limit. Abstract deadline mandatory (no author additions/removals after it; author order editable until full-paper deadline). Quotas: max 20 papers per author; max 1 paper per author when no co-author is a qualified reciprocal reviewer; authors on 3+ papers must review 6 papers; each submission needs one author registered to review 3 papers. As of 2026-12-30 the whole main-track review cycle is complete; upcoming items on the site: careers site and registration opened Dec 23, 2026, camera-ready instructions mid-Feb 2027, conference Apr 26-30, 2027. Adjacent (NOT main track) workshop dates: proposal deadline 9 Oct 2026 (passed), workshop acceptance notification 7 Dec 2026, suggested workshop contributions 1 Feb 2027, mandatory accepted workshop paper notification 26 Feb 2027."
             }
           ],
           "source": "https://iclr.cc/Conferences/2027/CallForPapers",
           "confidence": "high",
-          "notes": "Re-verified 2026-12-26 on the official site (iclr.cc/, /Conferences/2027/CallForPapers, /Dates, /index.html, /AuthorGuidelines, /Board, /Conferences/FutureMeetings) plus OpenReview and blog.iclr.cc. No edition with an upcoming submission deadline exists: ICLR 2028 is still unannounced (iclr.cc/Conferences/2028 and /Conferences/2028/CallForPapers -> HTTP 404; OpenReview group ICLR.cc/2028/Conference -> 'Group Not Found: ICLR.cc/2028/Conference' on 2026-12-26; api2.openreview.net group lookup also 404; the official Future Meetings page still lists only 'ICLR 2027: West Coast North America' and warns about predatory 'ICLR' listings such as WASET's). Hence ICLR 2027 (15th edition) is reported as the most recently announced edition, even though its abstract (Sep 18, 2026), full-paper (Sep 25, 2026) and rebuttal (Nov 5-18, 2026) deadlines and the final decisions (Dec 16, 2026) have all passed. Venue now confirmed on the homepage/index as Moscone Center, San Francisco CA USA, April 26-30, 2027 (Dates page still says 'location and dates to be announced'; main conference Apr 26-28, workshops Apr 29-30). PC chairs are named only in ICLR blog posts (blog.iclr.cc, e.g. the Sep 2 and Sep 10, 2026 posts signed 'ICLR 2027 Program Chairs'), not on iclr.cc, and without affiliations; the 2027 Board page lists only officers/board members (LeCun, Hofmann, Kim, Liu, Yue, Raffel, Hariharan, Oh, Vondrick), so affiliations are left null. No changes to main-track dates since the 2026-12-22 check.",
-          "last_checked": "2026-12-26"
+          "notes": "Re-verified 2026-12-30 on the official site (iclr.cc/, /Conferences/2027/CallForPapers, /Dates, /index.html, /AuthorGuidelines, /Board, /Conferences/FutureMeetings) plus OpenReview and blog.iclr.cc. No edition with an upcoming submission deadline exists: ICLR 2028 is still unannounced (iclr.cc/Conferences/2028 and /Conferences/2028/CallForPapers -> HTTP 404; OpenReview group ICLR.cc/2028/Conference -> 'Group Not Found: ICLR.cc/2028/Conference' on 2026-12-30; api2.openreview.net group lookup also 404; the official Future Meetings page still lists only 'ICLR 2027: West Coast North America' and warns about predatory 'ICLR' listings such as WASET's; latest ICLR blog posts are Sep 2 and Sep 10, 2026, both about ICLR 2027). Hence ICLR 2027 (15th edition) is reported as the most recently announced edition, even though its abstract (Sep 18, 2026), full-paper (Sep 25, 2026) and rebuttal (Nov 5-18, 2026) deadlines and the final decisions (Dec 16, 2026) have all passed. Venue confirmed on the homepage/index as Moscone Center, San Francisco CA USA, April 26-30, 2027 (Dates page still says 'location and dates to be announced'; main conference Apr 26-28, workshops Apr 29-30). PC chairs are named only in ICLR blog posts (blog.iclr.cc, signed 'ICLR 2027 Program Chairs'), not on iclr.cc, and without affiliations; the 2027 Board page lists only officers/board members (LeCun, Hofmann, Kim, Liu, Yue, Raffel, Hariharan, Oh, Vondrick), so affiliations are left null. No changes to main-track dates since the 2026-12-26 check.",
+          "last_checked": "2026-12-30"
         }
       ],
-      "last_checked": "2026-12-26"
+      "last_checked": "2026-12-30"
     },
     {
       "id": "icse",
@@ -1553,7 +1549,7 @@
       "name": "Integrated Formal Methods",
       "category": "Formal methods",
       "homepage": null,
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-30",
       "editions": [
         {
           "year": 2027,
@@ -1590,8 +1586,8 @@
           ],
           "source": "https://etaps.org/2027/cfp",
           "confidence": "high",
-          "notes": "The standalone iFM series ended with iFM 2025 (20th edition, Inria Paris). Per ifmconference.org ('iFM has merged with FASE to the new ETAPS conference iFS, with first instance at ETAPS 2027') and etaps.org/about/ifs, iFM continues as iFS (International Conference on Foundations and Formal Methods for Software and Systems), first edition at ETAPS 2027, Copenhagen (satellite events 10-11 April, main conferences 12-15 April 2027). Re-checked 2026-12-26 on the official ETAPS 2027 joint CFP (etaps.org/2027/cfp), the iFS 2027 page (etaps.org/2027/conferences/ifs/), etaps.org/about/ifs and ifmconference.org: submission 15 Oct 2026, notification 22 Dec 2026, camera-ready 25 Jan 2027, PC chairs Erika Abraham (RWTH Aachen) and Marsha Chechik (Toronto) - all unchanged; single submission round, no abstract deadline, no rebuttal (joint CFP table shows '-' in the iFS rebuttal row). Voluntary artifact submission 2027-01-11, artifact notification 2027-02-11. All dates AoE; deadlines firm. Because the 15 Oct 2026 AoE submission deadline has already passed, this remains the most recently announced edition: the next edition (iFS at ETAPS 2028, Karlsruhe, Germany, 2-7 April 2028, hosted by KIT) still has no CFP, dates or PC chairs announced - etaps.org/2028 is only a placeholder homepage explicitly pointing to ETAPS 2027 for current news, etaps.org/2028/cfp and etaps.org/2028/ifs return 404, and the ETAPS blog's latest posts (21 Dec 2026, 4 Nov 2026) contain no ETAPS/iFS 2028 CFP announcement (third-party aggregator guesses for 2028 dates were not used).",
-          "last_checked": "2026-12-26"
+          "notes": "The standalone iFM series ended with iFM 2025 (20th edition, Inria Paris). Per ifmconference.org ('iFM has merged with FASE to the new ETAPS conference iFS, with first instance at ETAPS 2027') and etaps.org/about/ifs, iFM continues as iFS (International Conference on Foundations and Formal Methods for Software and Systems), first edition at ETAPS 2027, Copenhagen (satellite events 10-11 April, main conferences 12-15 April 2027). Re-checked 2026-12-30 on the official ETAPS 2027 joint CFP (etaps.org/2027/cfp), the iFS 2027 page (etaps.org/2027/conferences/ifs/), etaps.org/about/ifs and ifmconference.org: submission 15 Oct 2026, notification 22 Dec 2026, camera-ready 25 Jan 2027, PC chairs Erika Abraham (RWTH Aachen) and Marsha Chechik (Toronto) - all unchanged; single submission round, no abstract deadline, no rebuttal (joint CFP table shows '-' in the iFS rebuttal row). Voluntary artifact submission 2027-01-11, artifact notification 2027-02-11. All dates AoE; deadlines firm. Because the 15 Oct 2026 AoE submission deadline has already passed, this remains the most recently announced edition: the next edition (iFS at ETAPS 2028, Karlsruhe, Germany, 2-7 April 2028, hosted by KIT) still has no CFP, dates or PC chairs announced - etaps.org/2028 is only a placeholder homepage explicitly pointing to ETAPS 2027 for current news, etaps.org/2028/cfp, /2028/ifs and /2028/important-dates return 404, and the ETAPS blog's latest posts (21 Dec 2026, 4 Nov 2026) contain no ETAPS/iFS 2028 CFP announcement (third-party aggregator guesses for 2028 dates were not used).",
+          "last_checked": "2026-12-30"
         }
       ]
     },
@@ -1848,7 +1844,7 @@
               "affiliation": "University of Southampton, UK"
             }
           ],
-          "notes": "No edition with an upcoming submission deadline exists as of 25 Dec 2026: LPAR-27/2027 is still not announced. Re-checked today: EasyChair Smart CFP search for 'LPAR' (https://easychair.org/cfp/search?query=LPAR) again reports 'There are no CFPs for future events matching your query' (LPAR-26 appears only under past events); a broader EasyChair search for 'Logic for Programming' lists no future LPAR CFP; the EasyChair CFP alias lpar27, the EasyChair smart-program site LPAR-27/index.html and the EasyChair conference aliases lpar27/lpar2027 all return 404; no lpar-27.info domain resolves (the LPAR-26 site lives at lpar-26.info, which redirects to the EasyChair smart-program site); conferences-computer.science/lpar/ still states 'No call is open' and lists no 2027 edition; the official LPAR-26 site still links only past editions (LPAR-19..LPAR-25) and its final programme/proceedings pages contain no next-edition announcement; the EPiC volume 112 preface (dated 24 Oct 2026) contains no next-edition announcement; conference chair Geoff Sutcliffe's conference list (cs.miami.edu/home/geoff/, checked today) mentions only LPAR-26 (Oct 2026) plus CADE-31 (Aug 2027) and AILA-6 (Apr 2027); Wikipedia's LPAR article (last edited 3 Oct 2026) lists no edition beyond the 25th (2024); lpar.net returns HTTP 403; general web search engines (web_search tool, DuckDuckGo, Mojeek, Ecosia, Bing) were rate-limited/blocked or returned only irrelevant results during this check. Reported edition is therefore the most recently announced one, LPAR-26 (26th edition), whose deadlines have all passed. LPAR is held every 1-2 years, so LPAR-27 is likely announced during 2027. Site spells PC chairs' affiliations as 'RTWH Aachen' (typo for RWTH Aachen) and labels the PC chairs 'Program Chairs' on the CFP; proceedings editors = PC chairs (EPiC Series in Computing vol. 112, published 23 Oct 2026).",
+          "notes": "No edition with an upcoming submission deadline exists as of 30 Dec 2026: LPAR-27/2027 is still not announced. Re-checked today: EasyChair Smart CFP search for 'LPAR' (https://easychair.org/cfp/search?query=LPAR) again reports 'There are no CFPs for future events matching your query' (LPAR-26 appears only under past events); a broader EasyChair search for 'Logic for Programming' lists no future LPAR CFP; the EasyChair CFP alias lpar27, the EasyChair smart-program site LPAR-27/index.html and the EasyChair conference aliases lpar27/lpar2027 all return 404; no lpar-27.info domain resolves (the LPAR-26 site lives at lpar-26.info, which redirects to the EasyChair smart-program site); conferences-computer.science/lpar/ still states 'No call is open' and lists no 2027 edition; the official LPAR-26 site still links only past editions (LPAR-19..LPAR-25) and its final programme/proceedings pages contain no next-edition announcement; the EPiC volume 112 preface (dated 24 Oct 2026) contains no next-edition announcement; conference chair Geoff Sutcliffe's conference list (cs.miami.edu/home/geoff/, checked today) mentions only LPAR-26 (Oct 2026) plus CADE-31 (Aug 2027) and AILA-6 (Apr 2027); Wikipedia's LPAR article (last edited 3 Oct 2026) lists no edition beyond the 25th (2024); lpar.net returns HTTP 403; general web search engines (web_search tool, DuckDuckGo, Mojeek, Ecosia, Bing) were rate-limited/blocked or returned only irrelevant results during this check. Reported edition is therefore the most recently announced one, LPAR-26 (26th edition), whose deadlines have all passed. LPAR is held every 1-2 years, so LPAR-27 is likely announced during 2027. Site spells PC chairs' affiliations as 'RTWH Aachen' (typo for RWTH Aachen) and labels the PC chairs 'Program Chairs' on the CFP; proceedings editors = PC chairs (EPiC Series in Computing vol. 112, published 23 Oct 2026).",
           "rounds": [
             {
               "name": "Main",
@@ -1865,7 +1861,7 @@
               "notes": "Single-blind review; no author response/rebuttal period and no submission timezone stated on the official CFP or conference site. All main-track deadlines (abstract 3 Jun, papers 21 Jun, notification 3 Aug, camera-ready 17 Sep 2026) and the conference itself (25-30 Oct 2026, Spetses) have passed. Separate LPAR-shorts track (17 Aug 2026) and co-located IWIL workshop (17 Aug 2026) are not main-track rounds."
             }
           ],
-          "last_checked": "2026-12-25",
+          "last_checked": "2026-12-30",
           "link": "https://easychair.org/smart-program/LPAR-26/index.html",
           "conference_start": "2026-10-25",
           "conference_end": "2026-10-30",
@@ -1873,7 +1869,7 @@
           "confidence": "high"
         }
       ],
-      "last_checked": "2026-12-25"
+      "last_checked": "2026-12-30"
     },
     {
       "id": "mfcs",
@@ -2079,7 +2075,7 @@
       "name": "Object-Oriented Programming, Systems, Languages, and Applications",
       "category": "Programming languages",
       "homepage": "https://www.sigplan.org/Conferences/OOPSLA/",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-30",
       "editions": [
         {
           "year": 2027,
@@ -2110,8 +2106,8 @@
               "final_version": "2027-03-05",
               "cfp": null,
               "submission_link": "https://oopsla27.hotcrp.com/",
-              "page_limit": "23 pages (\\documentclass[acmsmall,screen,review,anonymous]{acmart}), excluding required statements, references and supplementary material; revisions up to 25 pages; camera-ready 25 pages + up to 1 page of statements + references",
-              "notes": "SUBMISSION CLOSED (HotCRP deadlines page: 'Wednesday Oct 14, 2026, 11:59:59 PM AoE' shown as Past). Review still in progress as of 2026-11-30: author response Tue 1 - Sat 5 Dec 2026; initial notification Fri 18 Dec 2026; revision submission Fri 22 Jan 2027; revision notification Fri 12 Feb 2027; camera-ready Fri 5 Mar 2027. No separate abstract deadline; deadlines firm. Reserve-reviewer registration on TPMS required; max 5 submissions per author per round (max 2 with no senior authors)."
+              "page_limit": "23 pages with \\documentclass[acmsmall,screen,review,anonymous]{acmart}, excluding required statements, references and supplementary material; revisions up to 25 pages; camera-ready 25 pages + up to 1 page of statements + references",
+              "notes": "SUBMISSION CLOSED (HotCRP deadlines page lists 'Submission deadline: Wednesday Oct 14, 2026, 11:59:59 PM AoE' under Past). Reviewing now in the revision phase: author response Tue 1 - Sat 5 Dec 2026, initial notification Fri 18 Dec 2026, revision (resubmission) deadline Fri 22 Jan 2027 23:59:59 AoE (HotCRP: completed submissions may be updated until then), revision notification Fri 12 Feb 2027, camera-ready Fri 5 Mar 2027. No separate abstract deadline; deadlines firm. Reserve-reviewer registration on TPMS required; max 5 submissions per author per round (max 2 without senior authors)."
             },
             {
               "name": "Round 2",
@@ -2124,14 +2120,14 @@
               "final_version": "2027-08-27",
               "cfp": null,
               "submission_link": "https://oopsla27.hotcrp.com/",
-              "page_limit": "23 pages (\\documentclass[acmsmall,screen,review,anonymous]{acmart}), excluding required statements, references and supplementary material; revisions up to 25 pages; camera-ready 25 pages + up to 1 page of statements + references",
-              "notes": "NEXT UPCOMING DEADLINE (official CFP: 'Round 2 submission deadline April 7, 2027 (AoE)'; dates page: 'Wed 7 Apr 2027 OOPSLA Submission (Round 2)'). New papers may go to either round; papers rejected in R1 may not be resubmitted in R2. Author response Tue 15 - Sat 19 Jun 2027; initial notification Fri 2 Jul 2027; revision submission Fri 30 Jul 2027; revision notification Fri 13 Aug 2027; camera-ready Fri 27 Aug 2027. No separate abstract deadline; deadline firm. The HotCRP site (oopsla27.hotcrp.com) currently lists only the past Round 1 deadline, so the Round 2 instance is not yet open."
+              "page_limit": "23 pages with \\documentclass[acmsmall,screen,review,anonymous]{acmart}, excluding required statements, references and supplementary material; revisions up to 25 pages; camera-ready 25 pages + up to 1 page of statements + references",
+              "notes": "NEXT UPCOMING DEADLINE. Official CFP: 'Round 2 submission deadline April 7, 2027 (AoE)'; SPLASH 2027 dates page: 'Wed 7 Apr 2027 OOPSLA Submission (Round 2)'. New papers may go to either round; papers rejected (or desk-rejected) in Round 1 may not be resubmitted in Round 2. Author response Tue 15 - Sat 19 Jun 2027; initial notification Fri 2 Jul 2027; revision submission Fri 30 Jul 2027; revision notification Fri 13 Aug 2027; camera-ready Fri 27 Aug 2027. No separate abstract deadline; deadline firm. The HotCRP site (oopsla27.hotcrp.com) currently shows only the Round 1 deadlines, so the Round 2 instance is not yet open."
             }
           ],
           "source": "https://2027.splashcon.org/dates",
           "confidence": "high",
-          "notes": "OOPSLA 2027 is the main research track of SPLASH 2027 (Sun 10 - Fri 15 Oct 2027, Diplomat Hotel Prague, Czechia); accepted papers appear in the PACMPL OOPSLA 2027 volume and must be presented in person. Two reviewing rounds per the official CFP; all deadlines stated as firm. Round 1 (14 Oct 2026) has passed, so Round 2 (7 Apr 2027 AoE) is the next upcoming submission deadline. Chairs are titled 'RC (Review Committee) Co-chairs' on the official site. No OOPSLA/SPLASH 2028 call announced yet.",
-          "last_checked": "2026-11-30"
+          "notes": "OOPSLA 2027 is the main research track of SPLASH 2027 (Sun 10 - Fri 15 Oct 2027, Diplomat Hotel Prague, Czechia); accepted papers appear in the PACMPL OOPSLA 2027 volume and must be presented in person. Two reviewing rounds per the official CFP, all deadlines stated as firm. Round 1 (14 Oct 2026) has passed, so Round 2 (7 Apr 2027, AoE) is the next upcoming submission deadline. Track chairs are titled 'RC (Review Committee) Co-chairs' on the official site. No SPLASH/OOPSLA 2028 site exists yet (2028.splashcon.org does not resolve); SIGPLAN lists OOPSLA 2028 RC co-chairs as Michael Pradel (CISPA/Univ. of Stuttgart) and Alexandra Silva (Cornell), with no 2028 call or dates announced.",
+          "last_checked": "2026-12-30"
         }
       ]
     },
@@ -2169,17 +2165,17 @@
               "cfp": "https://www.usenix.org/conference/osdi27/call-for-papers",
               "submission_link": "https://osdi27.usenix.hotcrp.com/",
               "page_limit": "12 single-spaced 8.5x11 pages in 10-pt type / 12-pt leading two-column USENIX format, including figures and tables, plus unlimited pages of references; accepted papers get 14 pages in the proceedings plus references",
-              "notes": "Single hard-deadline cycle, no extensions: abstract registration Tue Dec 1, 2026, 5:59 pm EST (10:59 pm UTC; HotCRP shows 2:59:59 pm PST) is mandatory and placeholder/trivial abstracts are desk-rejected; complete papers due Tue Dec 8, 2026 at the same time. Both deadlines are now CLOSED (HotCRP deadlines page lists them as 'Past'), so no OSDI edition currently has an upcoming submission deadline. Research track and Operational Systems track share this deadline/CFP (tracks, not separate rounds). No author-response/rebuttal period is stated in the CFP (OSDI has no stated author response period). Still upcoming: notification Mar 16, 2027 and final papers Jun 3, 2027. For 2027: each submission must name a Volunteer Candidate Senior Reviewer (exemptions possible); max 8 submissions per author; mandatory institution anonymization for the Research track; conditional acceptance, no revise-and-resubmit; NSDI '27 Fall submissions barred as simultaneous submissions; an optional early 'first two pages' review stage may be added if submission volume requires it (a review stage, not a separate submission round)."
+              "notes": "Single hard-deadline cycle, no extensions: abstract registration Tue Dec 1, 2026, 5:59 pm EST (22:59 UTC; HotCRP shows 2:59:59 pm PST) is mandatory and placeholder/trivial abstracts are desk-rejected; complete papers due Tue Dec 8, 2026 at the same time. Both deadlines are now CLOSED (HotCRP deadlines page lists them as 'Past'), so no OSDI edition currently has an upcoming submission deadline. Research track and Operational Systems track share this deadline/CFP (tracks, not separate rounds). No author-response/rebuttal period is stated in the CFP. Still upcoming: notification Mar 16, 2027 and final papers Jun 3, 2027. For 2027: each submission must name a Volunteer Candidate Senior Reviewer (exemptions possible); max 8 submissions per author; mandatory institution anonymization for the Research track; conditional acceptance, no revise-and-resubmit; NSDI '27 Fall submissions barred as simultaneous submissions; an optional early 'first two pages' review stage may be added if submission volume requires it (a review stage, not a separate submission round)."
             }
           ],
           "source": "https://www.usenix.org/conference/osdi27/call-for-papers",
           "confidence": "high",
-          "notes": "OSDI '27 = 21st USENIX Symposium on Operating Systems Design and Implementation, July 7-9, 2027, Hyatt Regency Baltimore Inner Harbor, Baltimore, MD, USA (USENIX in cooperation with ACM SIGOPS). Re-checked 2026-12-26: the OSDI '27 paper deadline (Dec 8, 2026) has passed, so NO OSDI edition has an upcoming submission deadline; OSDI '27 is reported as the most recently announced edition with a CFP. The next edition, OSDI '28 (22nd OSDI), is listed on USENIX's calls-for-papers page as July 10-12, 2028 at The Westin Seattle, Seattle, WA, USA, but it has NO CFP and no announced submission dates: https://www.usenix.org/conference/osdi28 is an empty placeholder page, https://www.usenix.org/conference/osdi28/call-for-papers returns HTTP 404, and OSDI '28 appears without a 'View the CFP' link in USENIX's calls-for-papers listing (https://www.usenix.org/conferences/call-for-papers?page=1). OSDI is a single-cycle venue, so there are no additional rounds. Dates read from the official CFP 'Important Dates' section (abstract Dec 1, 2026 5:59 pm EST = 22:59 UTC; papers Dec 8, 2026; notification Mar 16, 2027; final papers Jun 3, 2027) and cross-checked against the HotCRP deadlines page (https://osdi27.usenix.hotcrp.com/deadlines, which lists both deadlines as 'Past'); program co-chairs, full program committee and steering committee at https://www.usenix.org/conference/osdi27.",
-          "last_checked": "2026-12-26",
+          "notes": "OSDI '27 = 21st USENIX Symposium on Operating Systems Design and Implementation, July 7-9, 2027, Hyatt Regency Baltimore Inner Harbor, Baltimore, MD, USA (USENIX in cooperation with ACM SIGOPS). Re-checked 2026-12-30: the OSDI '27 paper deadline (Dec 8, 2026) has passed, so NO OSDI edition has an upcoming submission deadline; OSDI '27 is reported as the most recently announced edition with a CFP. The next edition, OSDI '28 (22nd OSDI), is listed on USENIX's calls-for-papers page as July 10-12, 2028 at The Westin Seattle, Seattle, WA, USA, but it has NO CFP and no announced submission dates: https://www.usenix.org/conference/osdi28 is an empty placeholder page, https://www.usenix.org/conference/osdi28/call-for-papers returns HTTP 404, and OSDI '28 appears without a 'View the CFP' link in USENIX's calls-for-papers listing (https://www.usenix.org/conferences/call-for-papers?page=1). OSDI is a single-cycle venue, so there are no additional rounds. Dates read from the official CFP 'Important Dates' section (abstract Dec 1, 2026 5:59 pm EST = 22:59 UTC; papers Dec 8, 2026; notification Mar 16, 2027; final papers Jun 3, 2027) and cross-checked against the HotCRP deadlines page (https://osdi27.usenix.hotcrp.com/deadlines, which lists both deadlines as 'Past'); program co-chairs, full program committee and steering committee at https://www.usenix.org/conference/osdi27.",
+          "last_checked": "2026-12-30",
           "link": "https://www.usenix.org/conference/osdi27"
         }
       ],
-      "last_checked": "2026-12-26"
+      "last_checked": "2026-12-30"
     },
     {
       "id": "planqc",
@@ -2227,7 +2223,7 @@
       "name": "Programming Language Design and Implementation",
       "category": "Programming languages",
       "homepage": "https://www.sigplan.org/Conferences/PLDI/",
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-30",
       "editions": [
         {
           "year": 2027,
@@ -2255,13 +2251,13 @@
               "cfp": "https://pldi27.sigplan.org/track/pldi-2027-papers",
               "submission_link": "https://pldi2027.hotcrp.com",
               "page_limit": "20 pages of text (including any AI Use section), excluding the Data-Availability Statement, references and supplementary material, ACM acmsmall (PACMPL) format",
-              "notes": "Single submission cycle (PACMPL Issue PLDI 2027) with two rounds of reviewing. CFP: 'The submission deadline is 11:59 PM on Thursday, November 12, 2026 (anywhere on earth)' and 'There is no deadline for submitting abstracts' (hence no abstract deadline). Official dates page: submission Thu 12 Nov 2026; author response period Tue 16 - Thu 18 Feb 2027; author notification Thu 4 Mar 2027; revision deadline Tue 23 Mar 2027; final acceptance notification Thu 1 Apr 2027; camera-ready Thu 15 Apr 2027. This submission deadline has already passed (today is 26 Dec 2026); the remaining milestones are still ahead. New for 2027: reserve-reviewer policy (TPMS registration), Data-Availability Statement, mechanized-proof and AI-use disclosure requirements. The separate PLDI Research Artifacts track has a reviewer nomination deadline of Sun 10 Jan 2027, but artifact evaluation is not a main-track cycle."
+              "notes": "Single submission cycle (PACMPL Issue PLDI 2027) with two rounds of reviewing; CFP states 'The submission deadline is 11:59 PM on Thursday, November 12, 2026 (anywhere on earth)' and 'There is no deadline for submitting abstracts' (hence no abstract deadline). Official dates page: submission Thu 12 Nov 2026 (already passed as of 30 Dec 2026); author response period Tue 16 - Thu 18 Feb 2027; author notification Thu 4 Mar 2027; revision deadline Tue 23 Mar 2027; final acceptance notification Thu 1 Apr 2027; camera-ready Thu 15 Apr 2027. New for 2027: reserve-reviewer policy (TPMS registration), Data-Availability Statement, mechanized-proof and AI-use disclosure requirements. The separate PLDI Research Artifacts track has a reviewer nomination deadline of Sun 10 Jan 2027, but artifact evaluation is not a main-track cycle."
             }
           ],
           "source": "https://pldi27.sigplan.org/dates",
           "confidence": "high",
-          "notes": "Verified 2026-12-26 on official sources: pldi27.sigplan.org/dates and the PLDI 2027 home page (submission Thu 12 Nov 2026; author response Tue 16 - Thu 18 Feb 2027; notification Thu 4 Mar 2027; revision Tue 23 Mar 2027; final acceptance Thu 1 Apr 2027; camera-ready Thu 15 Apr 2027; conference 5-11 June 2027 at the Hyatt Regency Atlanta, part of FCRC), the PLDI Research Papers CFP (deadline 11:59 PM AoE 12 Nov 2026, no abstract deadline, 20-page acmsmall limit, HotCRP site pldi2027.hotcrp.com, Associate Editor = 'Program Chair' role), and the PLDI 2027 organizing-committee page listing Zhendong Su (ETH Zurich) as Program Committee Chair. No PLDI 2028 edition is announced: the official PLDI series page (conf.researchr.org/series/pldi, checked today) lists PLDI 2027 (48th edition) as the latest edition, with PLDI 2026 (Boulder, 15-19 June 2026) the most recent past edition; conf.researchr.org/home/pldi-2028 returns 404 and pldi28.sigplan.org does not respond. Since PLDI 2027's only submission deadline (12 Nov 2026) has passed and no later edition has a CFP, PLDI 2027 is reported as the most recently announced edition (a PLDI 2028 call would be expected around November 2027, but that is not an announced date).",
-          "last_checked": "2026-12-26"
+          "notes": "Re-verified 2026-12-30 on official sources: pldi27.sigplan.org/dates and the PLDI 2027 home page (submission Thu 12 Nov 2026; author response Tue 16 - Thu 18 Feb 2027; notification Thu 4 Mar 2027; revision Tue 23 Mar 2027; final acceptance Thu 1 Apr 2027; camera-ready Thu 15 Apr 2027; conference 5-11 June 2027 at the Hyatt Regency Atlanta, part of FCRC), the PLDI Research Papers CFP (deadline 11:59 PM AoE 12 Nov 2026, no abstract deadline, 20-page acmsmall limit, HotCRP site pldi2027.hotcrp.com, Associate Editor performs the former 'Program Chair' role), and the PLDI Review Committee / Organizing Committee pages listing Zhendong Su (ETH Zurich) as PC Chair. No PLDI 2028 edition is announced: the official PLDI series page (conf.researchr.org/series/pldi, checked today) lists PLDI 2027 (48th edition) as the latest edition with PLDI 2026 (Boulder, 15-19 June 2026) the most recent past edition; conf.researchr.org/home/pldi-2028 returns 404 and pldi28.sigplan.org does not respond. Since PLDI 2027's only submission deadline (12 Nov 2026) has passed and no later edition has a CFP, PLDI 2027 is reported as the most recently announced edition; its remaining milestones (author response, notification, revision, camera-ready) are still ahead.",
+          "last_checked": "2026-12-30"
         }
       ]
     },
@@ -2981,7 +2977,7 @@
       "name": "USENIX Security Symposium",
       "category": "SE & security",
       "homepage": null,
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-30",
       "editions": [
         {
           "year": 2027,
@@ -3013,7 +3009,7 @@
               "cfp": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
               "submission_link": "https://sec27cycle1.usenix.hotcrp.com/",
               "page_limit": "13 pages body text (excl. references and appendices); camera-ready max 20 pages total",
-              "notes": "Deadline passed. Mandatory registration (fixed title, fixed authors, tentative non-blank abstract, fixed topics) Aug 18, 2026; artifacts due Aug 28, 2026 (3-day grace); early-reject notification Oct 6, 2026; shepherded approval due Dec 15, 2026."
+              "notes": "Deadline passed (HotCRP shows registration deadline passed). Mandatory registration (fixed title, fixed authors, tentative non-blank abstract, fixed topics) Aug 18, 2026; submission artifacts due Aug 28, 2026 (3-day grace); early-reject notification Oct 6, 2026; shepherded approval due Dec 15, 2026."
             },
             {
               "name": "Cycle 2",
@@ -3026,14 +3022,14 @@
               "final_version": "2027-06-03",
               "cfp": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
               "page_limit": "13 pages body text (excl. references and appendices); camera-ready max 20 pages total",
-              "notes": "Next upcoming USENIX Security deadline. Mandatory registration (tentative title, authors, non-blank abstract, topics) due Jan 19, 2027; artifacts due Jan 29, 2027 (3-day grace); early-reject notification Mar 9, 2027; shepherded approval due May 18, 2027. Max 7 papers per author per cycle; accepted papers from both cycles appear in the '27 proceedings. Cycle 2 HotCRP site is live (currently shows 'submissions closed') though not yet hyperlinked on the CFP page.",
+              "notes": "Next upcoming USENIX Security deadline. Mandatory registration (tentative title, authors, non-blank abstract, topics) due Jan 19, 2027; submission artifacts due Jan 29, 2027 (3-day grace); early-reject notification Mar 9, 2027; shepherded approval due May 18, 2027. Max 7 papers per author per cycle; accepted papers from both cycles appear in the '27 proceedings. CFP labels the Cycle 2 submission site 'opening soon!' (HotCRP site is live but shows 'Submissions are currently closed'). Cycle 2 changes vs Cycle 1: softened registration requirements, mandatory AI Usage Statement, added vulnerability-disclosure guidance, Open Science/anonymous-URL logistics, LaTeX template required.",
               "submission_link": "https://sec27cycle2.usenix.hotcrp.com/"
             }
           ],
           "source": "https://www.usenix.org/conference/usenixsecurity27/call-for-papers",
           "confidence": "high",
-          "notes": "36th USENIX Security Symposium, Aug 11-13, 2027, Hyatt Regency Denver at Colorado Convention Center, Denver, CO, USA. Two submission cycles; all deadlines AoE per the official CFP 'Important Information (AoE)' block (CFP PDF sec27_cfp_112526.pdf, updated Nov 25, 2026). Verified on official site 2026-11-30.",
-          "last_checked": "2026-11-30"
+          "notes": "36th USENIX Security Symposium, Aug 11-13, 2027, Hyatt Regency Denver at Colorado Convention Center, Denver, CO, USA. Two submission cycles; all deadlines AoE per the official CFP 'Important Information (AoE)' block (CFP PDF sec27_cfp_120726_2.pdf, version dated Dec 7, 2026). Dates re-verified on the official CFP and symposium home pages on 2026-12-30 (home page banner: 'Cycle 2 mandatory paper registrations due January 19').",
+          "last_checked": "2026-12-30"
         }
       ]
     },
@@ -3043,7 +3039,7 @@
       "name": "Verification, Model Checking, and Abstract Interpretation",
       "category": "Formal methods",
       "homepage": null,
-      "last_checked": "2026-12-26",
+      "last_checked": "2026-12-30",
       "editions": [
         {
           "year": 2027,
@@ -3073,13 +3069,13 @@
               "cfp": "https://conf.researchr.org/home/VMCAI-2027#call-Call-for-Papers",
               "submission_link": "https://easychair.org/conferences/?conf=vmcai2027",
               "page_limit": "Regular papers 20 pages, tool papers 12 pages, case studies 20 pages (Springer LNCS format; references excluded, clearly marked appendices after the references not counted)",
-              "notes": "Single submission cycle, double-blind, Springer LNCS proceedings, EasyChair. Official Important Dates (AoE, UTC-12), re-read 2026-12-26: Paper Registration Wed 23 Sep 2026, Paper Submission Wed 30 Sep 2026, Notification Fri 6 Nov 2026, Camera Ready Fri 20 Nov 2026 - ALL NOW PAST; accepted papers and the full program (11-12 Jan 2027) are posted on the official site. No author-response/rebuttal period is announced. Optional artifact evaluation ran in parallel with paper review (not a separate paper round): artifact registration 2026-09-25, artifact submission 2026-09-30, smoke-test notification 2026-10-07, smoke-test response 2026-10-10, artifact notification 2026-11-06."
+              "notes": "Single submission cycle, double-blind, Springer LNCS proceedings, EasyChair. Official Important Dates (AoE, UTC-12), re-read 2026-12-30: Paper Registration Wed 23 Sep 2026, Paper Submission Wed 30 Sep 2026, Notification Fri 6 Nov 2026, Camera Ready Fri 20 Nov 2026 - ALL NOW PAST; accepted papers and the full two-day program (11-12 Jan 2027) are posted on the official site. No author-response/rebuttal period is announced. Optional artifact evaluation ran in parallel with paper review (not a separate paper round): artifact registration 2026-09-25, artifact submission 2026-09-30, smoke-test notification 2026-10-07, smoke-test response 2026-10-10, artifact notification 2026-11-06."
             }
           ],
           "source": "https://conf.researchr.org/dates/VMCAI-2027",
           "confidence": "high",
-          "notes": "No edition with an upcoming paper submission deadline as of 2026-12-26. VMCAI 2027 (28th edition, 11-12 Jan 2027, Hilton Mexico City Reforma, Mexico City, co-located with POPL 2027) is the most recently announced edition, and its paper registration (2026-09-23), submission (2026-09-30 AoE), notification (2026-11-06) and camera-ready (2026-11-20) dates have all passed. Re-checked 2026-12-26: the official VMCAI series page (https://conf.researchr.org/series/VMCAI) still lists VMCAI 2027 as the latest edition, https://conf.researchr.org/home/VMCAI-2028 returns 404, the POPL series page (https://conf.researchr.org/series/POPL) still lists POPL 2027 as the latest edition (VMCAI is always co-located with POPL), and WikiCFP returns no VMCAI 2028 CFP - i.e. no VMCAI 2028 CFP has been announced yet (VMCAI 2027's CFP appeared only in spring 2026, so VMCAI 2028 is not expected before ~spring 2027). Dates re-read today from the official Important Dates page; chairs (listed as 'Co-chair' on the papers Organizing Committee page) re-confirmed today; page limits, submission link and double-blind process from the CFP page.",
-          "last_checked": "2026-12-26"
+          "notes": "No edition with an upcoming paper submission deadline as of 2026-12-30. VMCAI 2027 (28th edition, 11-12 Jan 2027, Hilton Mexico City Reforma, Mexico City, co-located with POPL 2027) is the most recently announced edition, and its paper registration (2026-09-23), submission (2026-09-30 AoE), notification (2026-11-06) and camera-ready (2026-11-20) dates have all passed. Re-checked 2026-12-30: the official VMCAI series page (https://conf.researchr.org/series/VMCAI) still lists VMCAI 2027 as the latest edition, https://conf.researchr.org/home/VMCAI-2028 returns 404, popl28.sigplan.org is unreachable, the POPL series page (https://conf.researchr.org/series/POPL) still lists POPL 2027 as the latest edition (VMCAI is always co-located with POPL), and SIGPLAN's conference list has no VMCAI 2028 entry - i.e. no VMCAI 2028 CFP has been announced yet (VMCAI 2027's CFP appeared only in spring 2026, so VMCAI 2028 is not expected before ~spring 2027). Dates re-read today from the official Important Dates page; chairs (listed as 'Co-chair' on the papers Organizing Committee page) re-confirmed today; page limits, submission link and double-blind process from the CFP page.",
+          "last_checked": "2026-12-30"
         }
       ]
     }
