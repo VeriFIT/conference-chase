@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "categories": [
     "Formal methods",
     "Programming languages",
@@ -238,7 +238,7 @@
       "name": "Automated Technology for Verification and Analysis",
       "category": "Formal methods",
       "homepage": null,
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-31",
       "editions": [
         {
           "year": 2026,
@@ -1117,7 +1117,7 @@
       "name": "ACM International Conference on the Foundations of Software Engineering",
       "category": "SE & security",
       "homepage": null,
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-31",
       "editions": [
         {
           "year": 2027,
@@ -1777,7 +1777,7 @@
       "name": "Logic in Computer Science",
       "category": "Logic & theory",
       "homepage": "https://lics.siglog.org/",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-31",
       "editions": [
         {
           "year": 2027,
@@ -1808,14 +1808,14 @@
               "cfp": "https://lics.siglog.org/lics27/cfp.php",
               "submission_link": "https://lics27.hotcrp.com/",
               "page_limit": "22 pages in LIPIcs format, excluding references; clearly marked appendix allowed, read at reviewers' discretion",
-              "notes": "Single-cycle symposium (one round). Titles + ~100-word short abstracts due 14 Jan 2027 (HotCRP lists 'Registration deadline: Thursday Jan 14, 2027, 11:59:59 PM AoE'); full papers due 21 Jan 2027. All deadlines AoE and firm — late submissions not considered. Author response 25–28 Mar 2027; notification 15 Apr 2027; no camera-ready date stated. CFP text still says 'the submission link will be announced in due course', but the HotCRP site lics27.hotcrp.com is live. New for 2027: single-blind (non-anonymous) submissions, max 3 submissions per author (max 1 where no author has previously published at LICS), submitted version must be posted on arXiv within one week of the deadline, and substantive LLM/generative-AI use must be disclosed. Proceedings open access in LIPIcs, no publication charges. Workshops 19–20 June 2027.",
+              "notes": "Single-cycle symposium (one round). Titles + ~100-word short abstracts due 14 Jan 2027 (HotCRP: 'Registration deadline: Thursday Jan 14, 2027, 11:59:59 PM AoE'); full papers due 21 Jan 2027. All deadlines AoE and firm — late submissions not considered. Author response 25–28 Mar 2027; notification 15 Apr 2027; no camera-ready date stated. CFP text still says 'the submission link will be announced in due course', but the HotCRP site lics27.hotcrp.com is live. New for 2027: single-blind (non-anonymous) submissions, max 3 submissions per author (max 1 where no author has previously published at LICS), submitted version must be posted on arXiv within one week of the deadline, and substantive LLM/generative-AI use must be disclosed. Proceedings open access in LIPIcs, no publication charges. Workshops 19–20 June 2027.",
               "timezone": "AoE"
             }
           ],
           "source": "https://lics.siglog.org/lics27/cfp.php",
           "confidence": "high",
-          "notes": "LICS 2027 = 42nd Annual ACM/IEEE Symposium on Logic in Computer Science, Montréal 21–24 June 2027 (workshops 19–20 June). Confirmed as the next edition by lics.siglog.org ('Next LICS Conference: LICS 2027'; LICS 2026 was held in Lisbon 20–23 July 2026 as part of FLoC). Re-verified on the official CFP, home page and HotCRP on 2026-12-27; all dates unchanged. Invited speakers: Łukasz Kaiser (OpenAI), Joël Ouaknine (MPI-SWS), Laura Kovács (TU Wien, tutorial), Szymon Toruńczyk (Univ. of Warsaw, tutorial). Associate Chairs (Gilles Barthe, Michael Benedikt, Barbara König, Anca Muscholl) are PC members, not PC chairs, and are excluded.",
-          "last_checked": "2026-12-27"
+          "notes": "LICS 2027 = 42nd Annual ACM/IEEE Symposium on Logic in Computer Science, Montréal 21–24 June 2027 (workshops 19–20 June). Confirmed as the next edition by lics.siglog.org ('Next LICS Conference: LICS 2027'; LICS 2026 was held in Lisbon 20–23 July 2026 as part of FLoC). Re-verified on the official CFP, home page and HotCRP on 2026-12-31; all dates unchanged. Invited speakers: Łukasz Kaiser (OpenAI), Joël Ouaknine (MPI-SWS), Laura Kovács (TU Wien, tutorial), Szymon Toruńczyk (Univ. of Warsaw, tutorial). Associate Chairs (Gilles Barthe, Michael Benedikt, Barbara König, Anca Muscholl) are PC members, not PC chairs, and are excluded.",
+          "last_checked": "2026-12-31"
         }
       ]
     },
@@ -1877,7 +1877,7 @@
       "name": "Mathematical Foundations of Computer Science",
       "category": "Logic & theory",
       "homepage": null,
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-31",
       "editions": [
         {
           "year": 2026,
@@ -1914,8 +1914,8 @@
           ],
           "source": "https://mfcs2026.irif.fr/",
           "confidence": "high",
-          "notes": "Re-checked 2026-12-23: still no upcoming MFCS edition with an announced submission deadline. The 52nd MFCS (2027) has not been announced: conf.friedetzky.org (TCS list, last updated 23 December 2026, i.e. today) lists ICDCS/SPAA/PODC/CCC/ICALP/CPM/FCT 2027 etc. but no MFCS 2027; tcs-conf.github.io (fetched today) shows empty deadline-ahead/running/upcoming/planning tables; EATCS home page and the 'in cooperation with EATCS' / 'sponsored events' pages contain no MFCS 2027 entry; EATCS Bulletin no. 150 (October 2026) TOC has no MFCS 2027 announcement; the official MFCS 2026 site (fetched today) lists previous editions only (back to 1986) and no next-edition notice; searches for 'MFCS 2027'/'mfcs2027' returned no official site. Reported edition is therefore the most recently announced one, the 51st MFCS (Paris), whose submission deadline (2026-04-24 AoE) has passed and which was held 24-28 Aug 2026. All dates read directly from the official MFCS 2026 site.",
-          "last_checked": "2026-12-23"
+          "notes": "Re-checked 2026-12-31: still no upcoming MFCS edition with an announced submission deadline. The 52nd MFCS (2027) has not been announced: conf.friedetzky.org TCS list (last updated 31 December 2026, i.e. today) lists ICDCS/EuroCG/SPAA/WG/CIAC/PODC/CCC/SEA/IWOCA/ICALP/CPM/WORDS/AAIM/Eurocomb/FCT 2027 but no MFCS 2027; tcs-conf.github.io (fetched today) has empty deadline-ahead/running/upcoming/planning tables; EATCS 'in cooperation with EATCS' and 'sponsored events' pages contain no MFCS 2027 entry; EATCS Bulletin no. 150 (October 2026, latest issue) TOC has no MFCS 2027 announcement or calendar item; the official MFCS 2026 site (fetched today) lists previous editions only (back to 1986) and no next-edition notice; general web searches for 'MFCS 2027' returned no official site. Reported edition is therefore the most recently announced one, the 51st MFCS (Paris), whose submission deadline (2026-04-24 AoE) has passed and which was held 24-28 Aug 2026. All dates read directly from the official MFCS 2026 site.",
+          "last_checked": "2026-12-31"
         }
       ]
     },
@@ -1925,7 +1925,7 @@
       "name": "Network and Distributed System Security Symposium",
       "category": "SE & security",
       "homepage": "https://www.ndss-symposium.org/",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-31",
       "editions": [
         {
           "year": 2027,
@@ -1957,7 +1957,7 @@
               "cfp": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
               "submission_link": "https://ndss27-summer.hotcrp.com/",
               "page_limit": "13 pages, US letter two-column layout, excluding Ethics Considerations section, references and appendices",
-              "notes": "CLOSED (re-checked 2026-12-27: ndss27-summer.hotcrp.com says 'Submissions are currently closed'; 163 of 1153 submissions accepted). No separate abstract deadline; all deadlines 11:59 PM AoE (UTC-12). Other official CFP milestones: Round 1 early-reject/Round 2 notification + Round 1 reviews 18 Jun 2026; author rebuttal 15-17 Jul 2026 (tentative); interactive discussion with reviewers 15-22 Jul 2026 (tentative); author notification 29 Jul 2026 (tentative); minor-revision shepherd approval 19 Aug 2026; major-revision resubmission 31 Aug 2026; major-revision notification 16 Sep 2026; camera-ready 30 Sep 2026."
+              "notes": "CLOSED (re-checked 2026-12-31: ndss27-summer.hotcrp.com says 'Submissions are currently closed'; 163 of 1153 submissions accepted). No separate abstract deadline; all deadlines 11:59 PM AoE (UTC-12). Other official CFP milestones: Round 1 early-reject/Round 2 notification + Round 1 reviews 18 Jun 2026; author rebuttal 15-17 Jul 2026 (tentative); interactive discussion with reviewers 15-22 Jul 2026 (tentative); author notification 29 Jul 2026 (tentative); minor-revision shepherd approval 19 Aug 2026; major-revision resubmission 31 Aug 2026; major-revision notification 16 Sep 2026; camera-ready 30 Sep 2026."
             },
             {
               "name": "Fall",
@@ -1971,13 +1971,13 @@
               "cfp": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
               "submission_link": "https://ndss27-fall.hotcrp.com/",
               "page_limit": "13 pages, US letter two-column layout, excluding Ethics Considerations section, references and appendices",
-              "notes": "CLOSED — submissions page lists 'Call for Papers (CLOSED)' and ndss27-fall.hotcrp.com (re-checked 27 Dec 2026) states 'The deadline for registering submissions has passed' (28 of 1459 submissions accepted). Final author notification (2 Dec 2026) has also passed. Remaining official milestones: Major-Revision resubmission / Minor-Revision decision 5 Jan 2027; Major-Revision notification 25 Jan 2027; camera-ready 7 Feb 2027. Review timeline: Round 1 reviews 18 Sep-13 Oct 2026; Round 2 review deadline 18 Nov 2026; author rebuttal 19-21 Nov 2026; interactive discussion 19-26 Nov 2026."
+              "notes": "CLOSED — submissions page marks the Call for Papers '(CLOSED)'; ndss27-fall.hotcrp.com (re-checked 2026-12-31) states 'The deadline for registering submissions has passed' (28 of 1459 submissions accepted; HotCRP deadline shown as Thu 20 Aug 2026 07:59:59 EDT = 19 Aug 2026 23:59 AoE). Final author notification (2 Dec 2026) has also passed. Remaining official milestones: Major-Revision resubmission / Minor-Revision decision 5 Jan 2027; Major-Revision notification 25 Jan 2027; camera-ready 7 Feb 2027. Review timeline: Round 1 reviews 18 Sep-13 Oct 2026; Round 2 review deadline 18 Nov 2026; author rebuttal 19-21 Nov 2026; interactive discussion 19-26 Nov 2026."
             }
           ],
           "source": "https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/",
           "confidence": "high",
-          "notes": "Re-checked 2026-12-27 on the official site. NO NDSS main-track paper submission deadline is currently upcoming/open: NDSS runs exactly two review cycles per year and both NDSS 2027 cycles have closed (summer 6 May 2026; fall 19 Aug 2026 — the submissions page marks the Call for Papers 'CLOSED' and both HotCRP sites show submissions closed), so NDSS 2027 is reported as the most recently announced edition. NDSS 2028 is still NOT announced: https://www.ndss-symposium.org/ndss2028/ returns 404, the homepage/navigation and 'Previous NDSS Symposia' list stop at 2027, and the latest news item is still 4 Dec 2026 (co-located event CFPs for 2027). Based on the 2027 pattern (summer CFP opened 9 Apr 2026, deadline 6 May 2026) the NDSS 2028 summer CFP would likely open in spring 2027, but nothing is official. All NDSS deadlines are 11:59 PM AoE (UTC-12); double-blind; two review rounds per cycle; max 6 submissions per author per cycle (12 total); no separate abstract deadline. PC chairs appear as 'Program Chairs' on https://www.ndss-symposium.org/ndss2027/leadership/technical-program-committee/. Still-open NDSS 2027 calls (not main-track paper rounds): Call for Posters (deadline 8 Jan 2027 AoE, notification 25 Jan 2027, final abstract 12 Feb 2027, https://ndss27-posters.hotcrp.com/), plus co-located workshop CFPs (BAR, FutureG, PRISM, QSec).",
-          "last_checked": "2026-12-27"
+          "notes": "Re-checked 2026-12-31 on the official site. NO NDSS main-track paper submission deadline is currently open/upcoming: NDSS runs exactly two review cycles per year and both NDSS 2027 cycles have closed (summer 6 May 2026; fall 19 Aug 2026 — the submissions page lists 'Call for Papers (CLOSED)' and both HotCRP sites show submissions closed), so NDSS 2027 is reported as the most recently announced edition. NDSS 2028 is still NOT announced: https://www.ndss-symposium.org/ndss2028/ returns 404, the homepage/navigation and 'Previous NDSS Symposia' list stop at 2027, and the latest news item is still 4 Dec 2026 (co-located event CFPs for 2027). Based on the 2027 pattern (summer CFP opened 9 Apr 2026, deadline 6 May 2026) the NDSS 2028 summer CFP would likely open in spring 2027, but nothing is official. All NDSS deadlines are 11:59 PM AoE (UTC-12); double-blind; two review rounds per cycle; max 6 submissions per author per cycle (12 total); no separate abstract deadline. PC chairs appear as 'Program Chairs' on https://www.ndss-symposium.org/ndss2027/leadership/technical-program-committee/. Still-open NDSS 2027 calls (not main-track paper rounds): Call for Posters (deadline 8 Jan 2027 AoE, notification 25 Jan 2027, final abstract 12 Feb 2027, https://ndss27-posters.hotcrp.com/), plus co-located workshop CFPs (BAR, FutureG, PRISM, QSec).",
+          "last_checked": "2026-12-31"
         }
       ]
     },
@@ -2267,7 +2267,7 @@
       "name": "Principles of Programming Languages",
       "category": "Programming languages",
       "homepage": "https://www.sigplan.org/Conferences/POPL/",
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-31",
       "editions": [
         {
           "year": 2027,
@@ -2295,13 +2295,13 @@
               "cfp": "https://popl27.sigplan.org/track/POPL-2027-popl-research-papers#call-POPL-2027-Call-for-Papers",
               "submission_link": "https://popl27.hotcrp.com/",
               "page_limit": "25 pages of text excluding bibliography, PACMPL format (acmart LaTeX class, acmsmall option)",
-              "notes": "Single submission cycle; CFP states explicitly 'There is no abstract deadline'. Official Important Dates page (re-fetched 27 Dec 2026): POPL paper submission deadline Thu 9 Jul 2026 (11:59 PM AoE), author response period Mon 7 - Thu 10 Sep 2026, author notification Mon 5 Oct 2026 (conditional-acceptance decisions), revision deadline Mon 26 Oct 2026, final acceptance notification Mon 9 Nov 2026, camera-ready Mon 30 Nov 2026. ALL of these have passed -> no POPL main-track deadline is upcoming; only registration and the conference (10-16 Jan 2027, Hilton Mexico City Reforma) remain. Full program and accepted-paper list are posted."
+              "notes": "Single submission cycle; CFP states explicitly 'There is no abstract deadline'. Official Important Dates page (re-fetched 31 Dec 2026): POPL paper submission deadline Thu 9 Jul 2026 (11:59 PM AoE); author response period Mon 7 - Thu 10 Sep 2026; author notification Mon 5 Oct 2026 (conditional-acceptance decisions); revision deadline Mon 26 Oct 2026; final acceptance notification Mon 9 Nov 2026; camera-ready Mon 30 Nov 2026. ALL main-track milestones have passed, so no POPL submission deadline is currently upcoming; only registration and the conference (10-16 Jan 2027, Hilton Mexico City Reforma) remain. Full program and accepted-paper list are posted."
             }
           ],
           "source": "https://popl27.sigplan.org/dates",
           "confidence": "high",
-          "notes": "POPL 2027 (54th ACM SIGPLAN Symposium), 10-16 Jan 2027, Mexico City, Mexico (Hilton Mexico City Reforma); Program Chair Sharon Shoham (Tel Aviv University), General Chair Armando Solar-Lezama (MIT). Re-verified 27 Dec 2026: no edition with an upcoming paper submission deadline exists, so POPL 2027 is reported as the most recently announced edition. Its official Important Dates page (fetched today) shows every main-track milestone through camera-ready (Mon 30 Nov 2026) already past. POPL 2028 is still NOT announced: popl28.sigplan.org does not respond (timeouts over both http and https, re-tested 27 Dec 2026), conf.researchr.org/home/POPL-2028 returns 404, the official POPL series page (conf.researchr.org/series/POPL, fetched 27 Dec 2026) still lists POPL 2027 as the latest edition, and sigplan.org/Conferences/POPL plus sigplan.org/Conferences (generated 21 Dec 2026) list no future POPL edition; the White Rabbit aggregator (refreshed nightly, last checked 26 Dec 2026) likewise reports 'POPL 2028: paper submission expected early July 2027 ... the call is not out yet'. Based on the POPL 2026/2027 pattern, the POPL 2028 call (deadline ~early July 2027) is expected to appear in spring/summer 2027. The main track lists a single Program Chair plus Associate Chairs (PC members assisting her), so only Shoham is reported as chair.",
-          "last_checked": "2026-12-27"
+          "notes": "POPL 2027 (54th ACM SIGPLAN Symposium), 10-16 Jan 2027, Mexico City, Mexico (Hilton Mexico City Reforma); Program Chair Sharon Shoham (Tel Aviv University), General Chair Armando Solar-Lezama (MIT). Re-verified 31 Dec 2026: no edition with an upcoming paper submission deadline exists, so POPL 2027 is reported as the most recently announced edition; its official Important Dates page (fetched today) shows every main-track milestone through camera-ready (Mon 30 Nov 2026) already past. POPL 2028 is still NOT announced: popl28.sigplan.org does not respond (timeouts over both http and https, re-tested 31 Dec 2026), conf.researchr.org/home/POPL-2028 (and lowercase popl-2028) return 404, the official POPL series page (conf.researchr.org/series/POPL, fetched 31 Dec 2026) still lists POPL 2027 as the latest edition, and sigplan.org/Conferences/POPL plus sigplan.org/Conferences (both generated 21 Dec 2026) and sigplan.org/Announcements ('No current news') list no future POPL edition. Based on the POPL 2026/2027 pattern, the POPL 2028 call (deadline expected ~early July 2027) should appear in spring/summer 2027. The main track lists a single Program Chair plus Associate Chairs (PC members assisting her), so only Shoham is reported as chair.",
+          "last_checked": "2026-12-31"
         }
       ]
     },
@@ -2408,7 +2408,7 @@
       "name": "Static Analysis Symposium",
       "category": "Formal methods",
       "homepage": null,
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-31",
       "editions": [
         {
           "year": 2026,
@@ -2459,7 +2459,7 @@
               "cfp": null,
               "submission_link": "https://sas27.hotcrp.com/",
               "page_limit": null,
-              "notes": "Checked 2026-12-27: SAS 2027 (34th edition) still has NO call for papers and no paper-submission dates. Both https://2027.splashcon.org/home/sas-2027 and https://2027.splashcon.org/track/sas-2027-papers say 'We are working to fill this webpage' with only a placeholder 'Call for Papers (TBA)' heading plus a contact form (https://2027.splashcon.org/contact2/sas-2027-papers). The SAS dates page https://conf.researchr.org/dates/sas-2027 lists only 'Mon 11 - Tue 12 Oct 2027 / SAS 2027 / Conference' (flagged 'new') and no submission entries; https://2027.splashcon.org/dates likewise has no SAS submission deadlines (only OOPSLA rounds, SPLASH artifact evaluation and MPLR). The HotCRP site https://sas27.hotcrp.com/ exists ('Welcome to the SAS 2027 submissions site') but states 'Submissions are currently closed' with no due date, so abstract/paper deadline, rebuttal window, notification, camera-ready and page limit are all unpublished (null). The site's 'Important Dates' header shows AoE (UTC-12h) as the deadline timezone convention. The only announced SAS 2027 timeline is artifact evaluation (NOT the main track, so not listed as a round): AEC nominations due 2027-01-31; artifact submission 2027-05-14; bidding 2027-05-15/18; kick-the-tires 2027-05-19/28; review 2027-05-29 to 2027-06-29; decisions 2027-06-30/07-02 (all 'subject to change'). Based on recent practice a single spring LNCS round (papers due ~May, conference in October) is expected, but nothing is officially announced."
+              "notes": "Re-checked 2026-12-31: SAS 2027 (34th edition) still has NO call for papers and no paper-submission dates. Both https://2027.splashcon.org/home/sas-2027 and https://2027.splashcon.org/track/sas-2027-papers say 'We are working to fill this webpage' with only a placeholder 'Call for Papers (TBA)' heading plus a contact form (https://2027.splashcon.org/contact2/sas-2027-papers). The SAS dates page https://conf.researchr.org/dates/sas-2027 lists only 'Mon 11 - Tue 12 Oct 2027 / SAS 2027 / Conference' and no submission entries; https://2027.splashcon.org/dates likewise has no SAS submission deadlines (only OOPSLA rounds, SPLASH artifact evaluation and MPLR). The HotCRP site https://sas27.hotcrp.com/ exists ('Welcome to the SAS 2027 submissions site') but states 'Submissions are currently closed' with no due date, so abstract/paper deadline, rebuttal window, notification, camera-ready and page limit are all unpublished (null). The site's 'Important Dates' header shows AoE (UTC-12h) as the deadline timezone convention. The only announced SAS 2027 timeline is artifact evaluation (NOT the main track, so not listed as a round): AEC nominations due 2027-01-31; artifact submission 2027-05-14; bidding 2027-05-15/18; kick-the-tires 2027-05-19/28; review 2027-05-29 to 2027-06-29; decisions 2027-06-30/07-02 (all 'subject to change'). Based on recent practice a single spring LNCS round (papers due ~May, conference in October) is expected, but nothing is officially announced."
             }
           ],
           "source": "https://2027.splashcon.org/home/sas-2027",
@@ -2469,8 +2469,8 @@
           "conference_start": "2027-10-11",
           "conference_end": "2027-10-12",
           "link": "https://2027.splashcon.org/home/sas-2027",
-          "notes": "SAS 2026 (33rd; Oakland, CA, USA, Oct 6-8 2026; papers were due 2026-05-07 AoE) has already taken place, so no SAS edition currently has an upcoming submission deadline; SAS 2027 is the most recently announced edition and its CFP is still TBA. staticanalysis.org ('Next Edition', re-checked 2026-12-27) confirms the 34th SAS will be held in Prague, Czechia, co-located with SPLASH 2027, and lists Oakland, USA (2026) under 'Previous Editions'. SAS's own conference days are Mon 11 - Tue 12 Oct 2027, inside the overall SPLASH 2027 schedule Sun 10 - Fri 15 Oct 2027 (Diplomat Hotel Prague). PC chairs confirmed at https://2027.splashcon.org/committee/sas-2027-papers-program-committee; Artifact Evaluation chair: Anastasia Isychev, University of Sydney, Australia. As of 2026-12-27 no CFP or submission dates exist (unchanged since 2026-12-19/23), so all submission-related fields are null; a CFP announcement is expected in early 2027 (SAS 2026's papers were due in May).",
-          "last_checked": "2026-12-27",
+          "notes": "SAS 2026 (33rd; Oakland, CA, USA, Oct 6-8 2026; papers were due 2026-05-07 AoE) has already taken place, so no SAS edition currently has an upcoming submission deadline; SAS 2027 is the most recently announced edition and its CFP is still TBA. staticanalysis.org ('Next Edition', re-checked 2026-12-31) confirms the 34th SAS will be held in Prague, Czechia, co-located with SPLASH 2027, and lists Oakland, USA (2026) under 'Previous Editions'. SAS's own conference days are Mon 11 - Tue 12 Oct 2027, inside the overall SPLASH 2027 schedule Sun 10 - Fri 15 Oct 2027 (Diplomat Hotel Prague). PC chairs confirmed at https://2027.splashcon.org/committee/sas-2027-papers-program-committee; Artifact Evaluation chair: Anastasia Isychev, University of Sydney, Australia. As of 2026-12-31 no CFP or submission dates exist (unchanged since 2026-12-19/23/27), so all submission-related fields are null; a CFP announcement is expected in early 2027 (SAS 2026's papers were due in May).",
+          "last_checked": "2026-12-31",
           "pc_chairs": [
             {
               "name": "Isabella Mastroeni",
@@ -2629,7 +2629,7 @@
               "cfp": null,
               "submission_link": null,
               "page_limit": null,
-              "notes": "Re-checked 2026-12-22: SMT 2027 (25th edition) is the next edition but still has NO call for papers and NO submission deadline. The official site (smt-workshop.cs.uiowa.edu/2027/index.shtml) publishes only the workshop dates (July 19-20, 2027), venue (Amsterdam, NL), affiliation with CAV 2027, and scope/topics; navigation offers just 'Home' and 'Committees'. committees.shtml lists the two program chairs and 'Program Committee: To be announced.' Candidate CFP URLs (/2027/cfp.shtml, /2027/call-for-papers.shtml, /2027/call.shtml, /2027/cfp.html, /2027/submission.shtml, /2027/submissions.shtml) all return HTTP 404. No submission system link, page limit, notification or camera-ready date. The SMT series pages (index.shtml, meetings.shtml) still list SMT 2026 (Lisbon) as the last edition. Context from CAV 2027's call for workshops (all deadlines AoE): workshop webpages had to be online by Nov 1, 2026 (done), a 'Call for contributions' is due by Jan 1, 2027, and participant notifications 'TBD, likely by May 15, 2027' - so a CFP (historically with a spring deadline, e.g. May 2026 for SMT 2026) is expected imminently but is not yet published. Do not infer dates from prior years."
+              "notes": "SMT 2027 (25th International Workshop on Satisfiability Modulo Theories) is the next edition, but as of 2026-12-31 it still has NO published call for papers and NO submission deadline. The official site (https://smt-workshop.cs.uiowa.edu/2027/index.shtml) publishes only the workshop dates (July 19-20, 2027), venue (Amsterdam, The Netherlands, KIT), affiliation with CAV 2027, and scope/topics; navigation offers just 'Home' and 'Committees'. The committees page lists the two program chairs and 'Program Committee: To be announced.' Candidate CFP URLs (/2027/cfp.shtml, /2027/call-for-papers.shtml, /2027/call.shtml, /2027/cfp.html, /2027/submission.shtml, /2027/submissions.shtml) all return HTTP 404. No submission system link, page limit, notification or camera-ready date is stated. Do not infer dates from prior years (SMT 2026 had abstract May 3 / submission May 7, 2026 AoE, but that edition has already taken place). Note: during this re-check (2026-12-31) the smt-workshop.cs.uiowa.edu host was intermittently unreachable (requests timed out), so the site could not be re-read directly; the last direct read of the official site was 2026-12-22, when no CFP/dates were present. Context from CAV 2027's call for workshops (all deadlines AoE): workshop webpages had to be online by Nov 1, 2026 (done), a 'Call for contributions' is due by Jan 1, 2027, and participant notifications 'TBD, likely by May 15, 2027' - so a CFP (historically with a spring deadline) is expected imminently."
             }
           ],
           "source": "https://smt-workshop.cs.uiowa.edu/2027/index.shtml",
@@ -2648,11 +2648,11 @@
               "affiliation": "Inria, LMF, France"
             }
           ],
-          "notes": "SMT 2027 = 25th International Workshop on Satisfiability Modulo Theories, July 19-20, 2027, Amsterdam, The Netherlands (KIT venue), affiliated with CAV 2027. Confirmed on the CAV 2027 program page as an accepted workshop held on both Monday July 19 and Tuesday July 20, 2027, organized by Katalin Fazekas (TU Wien) and Hans-Jörg Schurr (Inria, LMF); CAV workshops Jul 19-20, main conference Jul 21-23, 2027 (CAV main-track deadline Jan 20, 2027 AoE). It is the next edition, but as of 2026-12-22 no CFP or submission deadline is published on the official site, so it is reported as the most recently announced edition with all deadline fields null. The previous edition SMT 2026 (24th, Lisbon, July 24-25, 2026, affiliated with IJCAR/FLoC 2026) closed submissions on May 7, 2026 (AoE) and has already taken place.",
-          "last_checked": "2026-12-22"
+          "notes": "SMT 2027 = 25th International Workshop on Satisfiability Modulo Theories, July 19-20, 2027, Amsterdam, The Netherlands (KIT venue), co-located with / affiliated with CAV 2027 (CAV 2027 workshops July 19-20, main conference July 21-23, 2027; CAV main-track deadline Jan 20, 2027 AoE). Organized by Katalin Fazekas (TU Wien) and Hans-Jörg Schurr (Inria, LMF), confirmed on the CAV 2027 program page as an accepted workshop held on both Monday July 19 and Tuesday July 20, 2027. It is the next edition, but no CFP or submission deadline is published on the official site, so it is reported as the most recently announced edition with all deadline fields null. The previous edition SMT 2026 (24th, Lisbon, July 24-25, 2026, affiliated with IJCAR/FLoC 2026) closed submissions on May 7, 2026 (AoE) and has already taken place.",
+          "last_checked": "2026-12-31"
         }
       ],
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-31"
     },
     {
       "id": "sp",
@@ -2660,7 +2660,7 @@
       "name": "IEEE Symposium on Security and Privacy",
       "category": "SE & security",
       "homepage": null,
-      "last_checked": "2026-12-27",
+      "last_checked": "2026-12-31",
       "editions": [
         {
           "year": 2027,
@@ -2719,7 +2719,7 @@
               "cfp": "https://sp2027.ieee-security.org/cfpapers.html",
               "submission_link": "https://cycle1.sp2027.ieee-security.org/",
               "page_limit": "13 pages of text + up to 5 pages for references and appendices (18 pages maximum; SoK references do not count)",
-              "notes": "CLOSED (deadline passed). Official CFP: abstract registration Jun 4, 2026; paper submission Jun 11, 2026; early-reject notification Jul 27, 2026; reviews released Aug 20, 2026; rebuttal text due Aug 27, 2026; interactive rebuttal period Aug 26 - Sep 3, 2026 (revised manuscript due Sep 3); acceptance notification Sep 11, 2026; submission to shepherd Oct 2, 2026; camera-ready Oct 16, 2026. All deadlines 23:59:59 AoE (UTC-12). Rebuttal: 750 words (non-interactive) or 750 words + revised manuscript (interactive). Max 6 papers per author per cycle."
+              "notes": "CLOSED (deadline passed). Official CFP 'First deadline': abstract registration Jun 4, 2026; paper submission Jun 11, 2026; early-reject notification Jul 27, 2026; reviews released Aug 20, 2026; rebuttal text due Aug 27, 2026; interactive rebuttal period Aug 26 - Sep 3, 2026 (revised manuscript due Sep 3); acceptance notification Sep 11, 2026; submission to shepherd Oct 2, 2026; camera-ready Oct 16, 2026. All deadlines 23:59:59 AoE (UTC-12). Rebuttal: 750 words (non-interactive) or 750 words + revised manuscript (interactive). Max 6 papers per author per cycle."
             },
             {
               "name": "Round 2 (Second deadline / Cycle 2)",
@@ -2733,7 +2733,7 @@
               "cfp": "https://sp2027.ieee-security.org/cfpapers.html",
               "submission_link": "https://cycle2.sp2027.ieee-security.org/",
               "page_limit": "13 pages of text + up to 5 pages for references and appendices (18 pages maximum; SoK references do not count)",
-              "notes": "CLOSED - the most recent S&P deadline; it passed ~3 weeks before today (HotCRP cycle-2 'Deadlines' page now shows 'Past': registration Wed Nov 11, 2026 07:59:59 EST, submission Wed Nov 18, 2026 06:59:59 EST = Nov 10 / Nov 17, 2026 AoE). Official CFP: early-reject notification Jan 18, 2027; reviews released Feb 11, 2027; rebuttal text due Feb 16, 2027; interactive rebuttal period Feb 17 - Feb 26, 2027 (revised manuscript due Feb 26); acceptance notification Mar 5, 2027; submission to shepherd Mar 26, 2027; camera-ready Apr 8, 2027. All deadlines 23:59:59 AoE (UTC-12). PC chairs warned cycle-2 dates may be adjusted if submissions exceed the planned volume. Rejected papers must wait 1 year to resubmit. S&P 2027 has only these two cycles - no third cycle, so no upcoming S&P submission deadline exists."
+              "notes": "CLOSED - the most recent S&P deadline; re-verified 2026-12-31: the cycle-2 HotCRP 'Deadlines' page lists both under 'Past' (registration Wed Nov 11, 2026 07:59:59 EST; submission Wed Nov 18, 2026 06:59:59 EST = Nov 10 / Nov 17, 2026 AoE) and the landing page says 'The deadline for registering submissions has passed.' Official CFP 'Second deadline': early-reject notification Jan 18, 2027; reviews released Feb 11, 2027; rebuttal text due Feb 16, 2027; interactive rebuttal period Feb 17 - Feb 26, 2027 (revised manuscript due Feb 26); acceptance notification Mar 5, 2027; submission to shepherd Mar 26, 2027; camera-ready Apr 8, 2027. All deadlines 23:59:59 AoE (UTC-12). PC chairs warned cycle-2 dates may be adjusted if submissions exceed the planned volume. Rejected papers must wait 1 year to resubmit. S&P 2027 has only these two cycles - no third cycle, so no upcoming S&P submission deadline exists."
             },
             {
               "name": "Round 1 (Cycle 1 / first deadline)",
@@ -2766,8 +2766,8 @@
           ],
           "source": "https://sp2027.ieee-security.org/cfpapers.html",
           "confidence": "high",
-          "notes": "48th IEEE Symposium on Security and Privacy (S&P 2027), Le Centre Sheraton Montreal Hotel, Montreal, Canada, May 17-20, 2027 (site header and IEEE TCSP 'Upcoming Events' give May 17-20; the home page states the symposium itself is May 17-19 with the Security and Privacy Workshops on May 20). PC chairs are listed on the official organizers/home page under 'Program Chairs'. Re-verified 2026-12-27 on the official CFP (sp2027.ieee-security.org/cfpapers.html), the official home/organizers pages, the IEEE TCSP CFP (ieee-security.org/Calendar/cfps/cfp-SP2027.html, which also gives the page limit and both submission-system links), the cycle-2 HotCRP deadlines page, the TCSP homepage 'Upcoming Events', and the Cipher CFP list (last modified 7/27/26). BOTH submission cycles (abstract/paper Jun 4/11 and Nov 10/17, 2026) are closed, so this is reported as the most recently announced edition, not an edition with an upcoming deadline. No S&P 2028 (49th) edition has been announced: sp2028.ieee-security.org does not resolve, ieee-security.org/Calendar/cfps/cfp-SP2028.html returns 404, the newest S&P entry in the TCSP CFP directory (most recently modified file is still cfp-SP2027.html, 2026-12-02) and in the Cipher CFP list is SP 2027, and the TCSP 'Upcoming Events' list shows no S&P beyond 2027. Next deadline to watch: S&P 2028 first cycle (expected around June 2027, not yet announced).",
-          "last_checked": "2026-12-27",
+          "notes": "48th IEEE Symposium on Security and Privacy (S&P 2027), Le Centre Sheraton Montreal Hotel, Montreal, Canada, May 17-20, 2027 (site header and IEEE TCSP 'Upcoming Events' give May 17-20; the home page states the symposium itself is May 17-19 with the Security and Privacy Workshops on May 20). PC chairs are listed on the official organizers/home page under 'Program Chairs'. Re-verified 2026-12-31 on the official CFP (sp2027.ieee-security.org/cfpapers.html), the official home/organizers pages, the IEEE TCSP CFP (ieee-security.org/Calendar/cfps/cfp-SP2027.html, which also gives the page limit and both submission-system links), the cycle-2 HotCRP deadlines page, the TCSP homepage 'Upcoming Events', and the Cipher CFP list (last modified 7/27/26). BOTH submission cycles (abstract/paper Jun 4/11 and Nov 10/17, 2026) are closed, so this is reported as the most recently announced edition, not an edition with an upcoming deadline. No S&P 2028 (49th) edition has been announced: sp2028.ieee-security.org does not resolve, ieee-security.org/Calendar/cfps/cfp-SP2028.html returns 404, the newest S&P entry in the TCSP CFP directory (most recently modified file is still cfp-SP2027.html, 2026-12-02) and in the Cipher CFP list is SP 2027, and the TCSP 'Upcoming Events' list shows no S&P beyond 2027. Next deadline to watch: S&P 2028 first cycle (expected around June 2027, not yet announced).",
+          "last_checked": "2026-12-31",
           "link": "https://sp2027.ieee-security.org/"
         }
       ]
@@ -2952,7 +2952,7 @@
               "timezone": "AoE",
               "cfp": null,
               "page_limit": null,
-              "notes": "No exact date announced. The live 'Key Dates TQC 2027' table on https://tqc-conference.org/2027/ (re-checked 2026-12-27) still lists only an ESTIMATED talk submission deadline of 'Early February 2027' (website update log: '18 Dec 2026 — Added estimated talk submission deadline'); all times 23:59 AoE. 'Early poster notification deadline' and 'Talk notification to authors' are TBA. No submission server (HotCRP) announced (hotcrp.science.uva.nl/tqc2027/ → 404); TQC has no author-response/rebuttal period. No live CFP page: /2027/call/ and /2027/cfp/ return 404 and the site navigation has no 'Call for papers' entry; the unpublished draft call in the official repo (IAQI/tqc-website, content/2027/call.md, still 'draft: true') lists TBA for server opening, deadline, notifications and final manuscript, and describes the usual format (3-page extended abstract excl. references + unlimited technical manuscript, first 15 pages in LIPIcs excl. references) — not used as the record since it is not live. Contact: pcchairs2027@tqc-conference.org."
+              "notes": "No exact date announced. The live 'Key Dates TQC 2027' table on https://tqc-conference.org/2027/ (re-checked 2026-12-31) still gives only an ESTIMATED talk submission deadline of 'Early February 2027' (website update log: '18 Dec 2026 — Added estimated talk submission deadline'); all times 23:59 AoE. 'Early poster notification deadline' and 'Talk notification to authors' are TBA. No submission server announced (hotcrp.science.uva.nl/tqc2027/ -> 404); TQC has no author-response/rebuttal period. No live CFP page: /2027/call/, /2027/cfp/ and /2027/program/ return 404 and the site navigation has no 'Call for papers' entry; the unpublished draft call in the official repo (IAQI/tqc-website, content/2027/call.md, still 'draft: true') lists TBA for server opening, deadline, notifications and final manuscript, and describes the usual format (3-page extended abstract excl. references + unlimited technical manuscript, first 15 pages in LIPIcs excl. references) — not used as the record since it is not live. Contact: pcchairs2027@tqc-conference.org."
             },
             {
               "name": "Poster-only",
@@ -2964,12 +2964,12 @@
             }
           ],
           "source": "https://tqc-conference.org/2027/",
-          "confidence": "high",
-          "notes": "Re-checked 2026-12-27. TQC 2027 (22nd edition) is the announced next edition: 28 Aug – 3 Sep 2027 at Maison MINATEC, Grenoble, France, tutorials during the first weekend; contact 2027@tqc-conference.org. Nothing has changed on the official site since the 23 Dec check (latest entry in the 'Website Updates' log is still '18 Dec 2026 — Added estimated talk submission deadline'), so there is still NO precise upcoming TQC submission deadline: the talk deadline is only given as 'Early February 2027' (estimated) and all other dates are TBA; no CFP page is live (/2027/call/ and /2027/cfp/ → 404) and content/2027/call.md in the official repo remains 'draft: true' with all dates TBA. Committees page (https://tqc-conference.org/2027/team/): PC Chair Tom Gur (University of Cambridge), PC Co-Chair Zoë Holmes (EPFL); Christian Schaffner (University of Amsterdam and QuSoft) is Technical Operations Chair, not a PC chair; PC members 'To be announced'; LOC chair Ivan Šupić (Université Grenoble Alpes); SC chair Bill Fefferman (University of Chicago). TQC 2026 (Sherbrooke, Québec, 31 Aug–4 Sep 2026) already took place with both rounds closed (talks 2026-02-01 AoE, poster-only 2026-04-20 AoE; LIPIcs Vol. 389). TQC 2028 = Sydney, Australia (no dates announced, https://tqc-conference.org/2027/2028/). All TQC deadlines are 23:59 AoE; proceedings appear in LIPIcs (Dagstuhl).",
-          "last_checked": "2026-12-27"
+          "confidence": "medium",
+          "notes": "Re-checked 2026-12-31: nothing has changed on the official site since the 27 Dec check (latest entry in the 'Website Updates' log is still '18 Dec 2026 — Added estimated talk submission deadline'), so there is still NO precise upcoming TQC submission deadline. TQC 2027 (22nd edition) is the announced next edition: 28 Aug – 3 Sep 2027 at Maison MINATEC, Grenoble, France, tutorials during the first weekend; contact 2027@tqc-conference.org. Conference dates are firm (high confidence), but the submission deadline is only an estimate ('Early February 2027') and all other dates are TBA, hence overall medium confidence. No CFP page is live (/2027/call/, /2027/cfp/, /2027/program/ -> 404) and content/2027/call.md in the official repo remains 'draft: true' with all dates TBA. Committees page (https://tqc-conference.org/2027/team/): PC Chair Tom Gur (University of Cambridge), PC Co-Chair Zoë Holmes (EPFL); Christian Schaffner (University of Amsterdam and QuSoft) is Technical Operations Chair, not a PC chair; PC members 'To be announced'; LOC chair Ivan Šupić (Université Grenoble Alpes); SC chair Bill Fefferman (University of Chicago). TQC 2026 (Sherbrooke, Québec, 31 Aug–4 Sep 2026) already took place with both rounds closed (talks 2026-02-01 AoE, poster-only 2026-04-20 AoE; LIPIcs Vol. 389). TQC 2028 = Sydney, Australia (no dates announced, https://tqc-conference.org/2027/2028/). All TQC deadlines are 23:59 AoE; proceedings appear in LIPIcs (Dagstuhl).",
+          "last_checked": "2026-12-31"
         }
       ],
-      "last_checked": "2026-12-27"
+      "last_checked": "2026-12-31"
     },
     {
       "id": "usenix-security",
